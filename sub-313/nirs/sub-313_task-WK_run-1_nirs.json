@@ -1,0 +1,9 @@
+{
+  "TaskName": "WK",
+  "SamplingFrequency": 4.54545,
+  "NIRSChannelCount": 129,
+  "NIRSSourceOptodeCount": 14,
+  "NIRSDetectorOptodeCount": 15,
+  "RecordingDuration": 836.44,
+  "RecordingType": "continuous"
+}
