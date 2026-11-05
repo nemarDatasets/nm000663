@@ -1,5 +1,5 @@
 {
-  "Name": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements (fNIRS)",
+  "Name": "Frontal fNIRS during paced finger and whole-body movements (Guérin et al. 2022)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

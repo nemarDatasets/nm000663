@@ -1,0 +1,61 @@
+{
+ "id": "zenodo_5147920",
+ "qc_version": "qc-1",
+ "n_recordings": 52,
+ "n_read": 52,
+ "channels_per_recording": {
+  "129": 52
+ },
+ "n_subjects": 26,
+ "recordings_per_subject": {
+  "2": 26
+ },
+ "channels_per_subject_max": {
+  "129": 26
+ },
+ "sources_used": {
+  "14": 52
+ },
+ "detectors_used": {
+  "15": 52
+ },
+ "sd_pairs": {
+  "43": 52
+ },
+ "wavelengths": {
+  "780,805,830": 52
+ },
+ "channel_types_total": {
+  "raw": 6708
+ },
+ "channel_type_sets": {
+  "raw:129": 52
+ },
+ "short_pairs": {
+  "0": 52
+ },
+ "short_how": {
+  "3D distance < 15 mm": 52
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [],
+ "n_outlier_recordings": 0,
+ "outlier_subjects": [],
+ "channel_stats_overall": {
+  "n_channels_total": 6708,
+  "pct_channels_flat_gt50": 0.0,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.0,
+  "sci_median_of_recordings": 0.652605,
+  "cardiac_frac_median_of_recordings": 0.115711,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

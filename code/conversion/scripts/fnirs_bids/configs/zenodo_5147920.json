@@ -1,0 +1,6 @@
+{
+ "subject_regex": "(?:^|/)S(\\d{3})[A-Z]{2}_run",
+ "task_regex": "(?:^|/)S\\d{3}([A-Z]{2})_run",
+ "run_regex": "_run(\\d+)",
+ "not_converted_note": "Task labels: CD = circle drawing, WK = walking (task names in the release analysis scripts, behavioral_data_processing.Rmd)."
+}
