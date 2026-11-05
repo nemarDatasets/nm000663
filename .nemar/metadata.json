@@ -1,0 +1,96 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Guérin, Ségolène M. R.": {
+      "orcid": "0000-0003-0990-9408",
+      "affiliations": [
+        {
+          "name": "SCALab, University of Lille"
+        }
+      ]
+    },
+    "Vincent, Marion A.": {
+      "orcid": "0000-0002-1761-7491",
+      "affiliations": [
+        {
+          "name": "SCALab, University of Lille"
+        }
+      ]
+    },
+    "Delevoye-Turrell, Yvonne N.": {
+      "orcid": "0000-0003-4034-3684",
+      "affiliations": [
+        {
+          "name": "SCALab, University of Lille"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.5147920",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1111/psyp.14226",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000663",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000663",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements (fNIRS)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "331 MB (53 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains fNIRS recordings from 26 participants performing continuous circle-drawing (finger/upper-limb) and walking (whole-body) movements under different motor pacing conditions. It supports investigation of frontal haemodynamic responses during paced rhythmic movement. Data are raw continuous-wave intensity signals at three wavelengths, converted to BIDS-NIRS (SNIRF) from the public Zenodo release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 780, 805 and 830 nm during two tasks, circle drawing (CD) and walking (WK). Raw CW intensity data are stored in SNIRF files, with optode positions and stimulus events retained from the source files.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "motor pacing"
+    },
+    {
+      "term": "frontal cortex"
+    },
+    {
+      "term": "walking"
+    },
+    {
+      "term": "circle drawing"
+    },
+    {
+      "term": "haemodynamic response"
+    }
+  ],
+  "source_hash": "584171c3db88df831cfa19757ac2f86e5bd13781dbac5aa68b33f4edf4e7e316"
+}
