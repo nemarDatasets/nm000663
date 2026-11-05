@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Frontal fNIRS during paced finger and whole-body movements (Guérin et al. 2022)",
+  "description": "Continuous-wave fNIRS recordings of frontal-cortex haemodynamic responses in 26 participants performing paced and unpaced continuous finger (circle drawing) and whole-body (walking) movements. The data were collected to study how motor pacing affects frontal haemodynamic activity during upper-limb and whole-body movements. This copy is a BIDS-NIRS conversion of the public Zenodo release, stored as SNIRF with raw CW intensity at three wavelengths.",
+  "methods_description": "Raw continuous-wave fNIRS (SNIRF dataType 1) was recorded at 780, 805 and 830 nm during two tasks, circle drawing (CD) and walking (WK). Files were converted to BIDS 1.10 without filtering, resampling or rescaling. Metadata tags were anonymized, and the data include 988 events across 52 recordings.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Guérin, Ségolène M. R.": {
       "orcid": "0000-0003-0990-9408",
@@ -27,6 +32,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "motor pacing"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "Walking",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+    },
+    {
+      "term": "finger movement"
+    },
+    {
+      "term": "haemodynamic response"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.5147920",
@@ -49,48 +76,24 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements (fNIRS)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "331 MB (53 files)"
+    "662 MB (67 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "This dataset contains fNIRS recordings from 26 participants performing continuous circle-drawing (finger/upper-limb) and walking (whole-body) movements under different motor pacing conditions. It supports investigation of frontal haemodynamic responses during paced rhythmic movement. Data are raw continuous-wave intensity signals at three wavelengths, converted to BIDS-NIRS (SNIRF) from the public Zenodo release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 780, 805 and 830 nm during two tasks, circle drawing (CD) and walking (WK). Raw CW intensity data are stored in SNIRF files, with optode positions and stimulus events retained from the source files.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "motor pacing"
-    },
-    {
-      "term": "frontal cortex"
-    },
-    {
-      "term": "walking"
-    },
-    {
-      "term": "circle drawing"
-    },
-    {
-      "term": "haemodynamic response"
-    }
-  ],
-  "source_hash": "584171c3db88df831cfa19757ac2f86e5bd13781dbac5aa68b33f4edf4e7e316"
+  "source_hash": "f2f12d77ab3db0062a688bc4e34f3b725bdad262e7e73dca95e6363a4f36b385"
 }
