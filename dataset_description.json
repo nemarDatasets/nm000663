@@ -30,5 +30,11 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/psyp.14226).",
   "EthicsApprovals": [
     "The ethics committee of the University of Lille (France) approved the study (reference 2017- 8- S52)."
+  ],
+  "Funding": [
+    "Agence Nationale de la Recherche, 11-EQPX-0023",
+    "Agence Nationale de la Recherche, ANR‐11‐EQPX‐0023",
+    "Centre National de la Recherche Scientifique, CNRS 80PRIME‐ 2020‐KinAImotion",
+    "Université de Lille, PhD ministerial grant 2018"
   ]
 }
