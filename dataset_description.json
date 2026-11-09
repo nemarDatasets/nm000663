@@ -27,5 +27,8 @@
       "URL": "https://zenodo.org/record/5147920"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/psyp.14226)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/psyp.14226).",
+  "EthicsApprovals": [
+    "The ethics committee of the University of Lille (France) approved the study (reference 2017- 8- S52)."
+  ]
 }
