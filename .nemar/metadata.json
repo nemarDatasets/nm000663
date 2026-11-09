@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frontal fNIRS during paced finger and whole-body movements (Guérin et al. 2022)",
-  "description": "Continuous-wave fNIRS recordings of frontal-cortex haemodynamic responses in 26 participants performing paced and unpaced continuous finger (circle drawing) and whole-body (walking) movements. The data were collected to study how motor pacing affects frontal haemodynamic activity during upper-limb and whole-body movements. This copy is a BIDS-NIRS conversion of the public Zenodo release, stored as SNIRF with raw CW intensity at three wavelengths.",
-  "methods_description": "Raw continuous-wave fNIRS (SNIRF dataType 1) was recorded at 780, 805 and 830 nm during two tasks, circle drawing (CD) and walking (WK). Files were converted to BIDS 1.10 without filtering, resampling or rescaling. Metadata tags were anonymized, and the data include 988 events across 52 recordings.",
+  "description": "Frontal functional near-infrared spectroscopy (fNIRS) recordings from 26 participants performing continuous, metronome-paced finger (circle drawing on a touchscreen) and whole-body (stepping on the spot, walking) movements. The study examined how motor pacing affects frontal haemodynamic responses. Data are continuous-wave SNIRF recordings (780, 805 and 830 nm) converted to BIDS-NIRS, with 52 recordings and task events.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu FOIRE-3000/16 system at 780, 805 and 830 nm over bilateral orbitofrontal/frontopolar and prefrontal cortex, placed according to the 10-20 system. Participants performed circle drawing (CD) and steady-state walking/stepping on the spot (WK), each paced by a metronome at three tempi.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,15 +37,18 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "motor pacing"
     },
     {
       "term": "prefrontal cortex"
     },
     {
-      "term": "Walking",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+      "term": "walking"
     },
     {
       "term": "finger movement"
@@ -95,5 +98,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "f2f12d77ab3db0062a688bc4e34f3b725bdad262e7e73dca95e6363a4f36b385"
+  "source_hash": "fad08a22c3e023eddc4f85598bb4a703cc48d9cfb071a7e29596099da6e30822"
 }
