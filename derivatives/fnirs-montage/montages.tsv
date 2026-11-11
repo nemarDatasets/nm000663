@@ -1,0 +1,2 @@
+montage_id	tier	heuristic	method	n_recordings	hours	n_sources	n_detectors	n_channels	n_pairs	n_short_channels	sd_median_mm	fit_rms_mm	channels_table	representative_recording	state
+m9c1f2b29b1012c97	T4	yes	heuristic: undocumented frame kept as is (RMS distance to the nearest standard_1005 position 12.8 mm, centred isotropic fit 21.15 mm)	52	12.2264	14	15	129	43	0	33.75	12.80	montages/m9c1f2b29b1012c97_channels.tsv	sub-315/nirs/sub-315_task-WK_run-1_nirs.snirf	ok
