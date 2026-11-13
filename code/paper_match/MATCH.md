@@ -2,7 +2,7 @@
 
 - Paper: Ségolène M. R. Guérin (first author) (2022). Effects of motor pacing on frontal‐hemodynamic responses during continuous upper‐limb and whole‐body movements. Psychophysiology. https://doi.org/10.1111/psyp.14226
 - Association: confirmed (data statement: study data and materials shared openly at doi 10.5281/zenodo.5147920; the Zenodo record is the 'Data set and code for the article' (doi 10.1111/ [...]; N: 25 participants included; 1 removed for headset shift, 9 for poor optical coupling (replaced); final N = 15 / deposit 26 sub-* folders, 52 recordings; task: circle drawing on a touchscreen and steady-state walking (stepping on the spot), each paced by a metronome at three tempi / deposit TaskName CD (26) and W [...]; device: Shimadzu FOIRE-3000/16, 780/805/830 nm, 2.27 Hz, 11 sources, 11 detectors, 18 channels / deposit 780/805/830 nm, 4.54545 Hz, 14 sources, 15 detectors, 4 [...]; authors: Guérin SMR, Vincent MA, Delevoye-Turrell YN (Psychophysiology) / deposit Authors: Guérin, Vincent, Delevoye-Turrell (Zenodo creators)).
-- Match made by the facts lane against commit 8b3f2e7e8d493ffd1fa0989b8c899e051d38f108; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 8b3f2e7e8d49 of this dataset.
 - Licence of the copy used: cc-by-nc-nd (no redistribution: quotes cut to 200 characters).
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
