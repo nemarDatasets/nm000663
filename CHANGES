@@ -1,3 +1,9 @@
+1.0.6
+  - Name changed to "Frontal fNIRS and motion capture during paced circle drawing and walking in healthy adults (Guérin et al. 2023)" (was "Frontal fNIRS during paced finger and whole-body movements (Guérin et al. 2022)"); README title updated to match
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+
 1.0.5
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 

@@ -1,5 +1,5 @@
 {
-  "Name": "Frontal fNIRS during paced finger and whole-body movements (Guérin et al. 2022)",
+  "Name": "Frontal fNIRS and motion capture during paced circle drawing and walking in healthy adults (Guérin et al. 2023)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -17,7 +17,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "4efc8a880f",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000663/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],
