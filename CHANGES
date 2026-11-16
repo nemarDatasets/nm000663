@@ -1,3 +1,6 @@
+1.0.7
+  - Documented the time unit of recordings whose SNIRF files declare it as 'unknown' (read as seconds) in Known issues; signal data were not changed
+
 1.0.6
   - Name changed to "Frontal fNIRS and motion capture during paced circle drawing and walking in healthy adults (Guérin et al. 2023)" (was "Frontal fNIRS during paced finger and whole-body movements (Guérin et al. 2022)"); README title updated to match
   - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
