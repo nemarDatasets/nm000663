@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frontal fNIRS and motion capture during paced circle drawing and walking in healthy adults (Guérin et al. 2023)",
-  "description": "Frontal functional near-infrared spectroscopy (fNIRS) recordings with motion capture-related task events from healthy adults performing metronome-paced circle drawing on a touchscreen and steady-state walking (stepping on the spot). The dataset investigates how motor pacing at different tempi affects frontal haemodynamic responses during continuous upper-limb and whole-body movements. It comprises 52 continuous-wave SNIRF recordings from 26 participants at 780, 805 and 830 nm, converted to BIDS-NIRS.",
-  "methods_description": "Continuous-wave fNIRS was recorded over the frontal cortex with a Shimadzu FOIRE-3000/16 system at three wavelengths (780, 805, 830 nm). Participants performed circle drawing on a touchscreen and walking in place, each paced by a metronome at three tempi. Data are stored as raw CW intensity in SNIRF format with events derived from stimulus markers.",
+  "description": "This dataset contains frontal functional near-infrared spectroscopy (fNIRS) recordings acquired with a continuous-wave Shimadzu FOIRE-3000/16 system at 780, 805 and 830 nm in healthy adults. Participants performed two paced continuous movements, circle drawing on a touchscreen and steady-state walking (stepping on the spot), each synchronized to a metronome at three tempi. The data, shared in SNIRF format within a BIDS-NIRS structure, support investigation of how motor pacing affects frontal haemodynamic responses during upper-limb and whole-body movements.",
+  "methods_description": "Frontal fNIRS was recorded with a Shimadzu FOIRE-3000/16 continuous-wave system (780/805/830 nm) over bilateral orbitofrontal/frontopolar cortex, with the montage placed relative to Cz according to the 10-20 system. Participants performed circle drawing on a touchscreen and walking (stepping on the spot), each paced by a metronome at three tempi. The release comprises 26 subjects and 52 recordings, converted to BIDS-NIRS with raw CW intensity signals.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,6 +37,11 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "motor pacing"
     },
     {
@@ -51,7 +56,7 @@
       "term": "circle drawing"
     },
     {
-      "term": "hemodynamic response"
+      "term": "hemodynamic responses"
     }
   ],
   "related_identifiers": [
@@ -76,6 +81,29 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "Agence Nationale de la Recherche, ANR‐11‐EQPX‐0023"
+    },
+    {
+      "funder_name": "Centre National de la Recherche Scientifique, CNRS 80PRIME‐ 2020‐KinAImotion"
+    },
+    {
+      "funder_name": "Université de Lille, PhD ministerial grant 2018"
+    },
+    {
+      "funder_name": "Agence Nationale de la Recherche",
+      "award_number": "11-EQPX-0023"
+    },
+    {
+      "funder_name": "Centre National de la Recherche Scientifique",
+      "award_number": "80PRIME-2020-KinAImotion"
+    },
+    {
+      "funder_name": "Université de Lille",
+      "award_title": "PhD ministerial grant 2018"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
@@ -95,31 +123,5 @@
     ".txt",
     ".zip"
   ],
-  "funding_references": [
-    {
-      "funder_name": "Agence Nationale de la Recherche, 11-EQPX-0023"
-    },
-    {
-      "funder_name": "Agence Nationale de la Recherche, ANR‐11‐EQPX‐0023"
-    },
-    {
-      "funder_name": "Centre National de la Recherche Scientifique, CNRS 80PRIME‐ 2020‐KinAImotion"
-    },
-    {
-      "funder_name": "Université de Lille, PhD ministerial grant 2018"
-    },
-    {
-      "funder_name": "Agence Nationale de la Recherche",
-      "award_number": "ANR-11-EQPX-0023"
-    },
-    {
-      "funder_name": "Centre National de la Recherche Scientifique",
-      "award_number": "80PRIME-2020-KinAImotion"
-    },
-    {
-      "funder_name": "Université de Lille",
-      "award_title": "PhD ministerial grant 2018"
-    }
-  ],
-  "source_hash": "9e429ae2f9e3eb97d43700a9937f39832d9dd523b323f820e9619e00e4964608"
+  "source_hash": "44a45d5a78ce304c416cdef55a8ac4bb1c2093f61ac7a5a4c72a9fbf6f65f728"
 }
