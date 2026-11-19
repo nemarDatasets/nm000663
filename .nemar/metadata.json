@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frontal fNIRS and motion capture during paced circle drawing and walking in healthy adults (Guérin et al. 2023)",
-  "description": "This dataset contains frontal functional near-infrared spectroscopy (fNIRS) recordings acquired alongside motor tasks in healthy adults performing metronome-paced circle drawing on a touchscreen and steady-state walking (stepping on the spot). It was collected to examine how motor pacing affects frontal haemodynamic responses during continuous upper-limb and whole-body movements. The data are provided in BIDS-NIRS format (SNIRF, continuous-wave intensity at 780, 805 and 830 nm) for 26 subjects and 52 recordings.",
-  "methods_description": "Continuous-wave fNIRS (Shimadzu FOIRE-3000/16, wavelengths 780/805/830 nm) was recorded over bilateral frontal cortex using a montage based on the 10-20 system. Participants performed circle drawing (CD) and walking (WK) tasks, each paced by a metronome at three tempi. Raw intensity data were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains frontal functional near-infrared spectroscopy (fNIRS) recordings with motion capture from healthy adults performing continuous, metronome-paced circle drawing on a touchscreen and steady-state walking (stepping on the spot). It was collected to examine how motor pacing affects frontal haemodynamic responses during upper-limb and whole-body movements. The data are provided in BIDS-NIRS format as SNIRF files from 26 subjects (52 recordings, 780/805/830 nm continuous-wave).",
+  "methods_description": "Continuous-wave fNIRS was recorded over the frontal cortex with a Shimadzu FOIRE-3000/16 system at 780, 805 and 830 nm. Participants performed circle drawing on a touchscreen and walking on the spot, each paced by a metronome at three tempi. The montage followed the 10-20 system, referenced to Cz, over bilateral orbitofrontal/frontopolar cortex.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -48,9 +48,7 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "Walking",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+      "term": "walking"
     },
     {
       "term": "circle drawing"
@@ -123,5 +121,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "6d821f99a28735b22812057a032abc962e6c53e8b78032b64f8a88b7f3204d11"
+  "source_hash": "1f462f90b3102ca47873b7f312c0439b8e7d75be7a232ebcbff5dbec91a4658a"
 }
