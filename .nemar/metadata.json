@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements",
-  "description": "Frontal functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing paced circle drawing on a touchscreen and paced walking (stepping on the spot). Movements were paced by a metronome at three tempi, to examine the effects of motor pacing on frontal haemodynamic responses during continuous upper-limb and whole-body movements. The data are continuous-wave SNIRF recordings (780, 805 and 830 nm) from 26 subjects, converted to BIDS-NIRS from the public Zenodo release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu FOIRE-3000/16 system at 780/805/830 nm over bilateral orbitofrontal/frontopolar and prefrontal cortex, with the montage placed according to the 10-20 system. Participants performed circle drawing and steady-state walking, each paced by a metronome at three tempi.",
+  "description": "Frontal functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing continuous paced movements: circle drawing on a touchscreen and walking (stepping on the spot). Movements were paced by a metronome at three tempi. The study examined the effects of motor pacing on frontal haemodynamic responses during upper-limb and whole-body movements. The data are provided as raw continuous-wave SNIRF recordings from 26 subjects (52 recordings) converted to BIDS-NIRS.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu FOIRE-3000/16 system at 780, 805 and 830 nm over bilateral frontal regions, with the montage placed according to the 10-20 system. Participants performed circle drawing on a touchscreen and steady-state walking, each paced by a metronome at three tempi. The raw SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,7 +51,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     },
     {
-      "term": "hemodynamic responses"
+      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -108,7 +108,7 @@
     "nirs"
   ],
   "sizes": [
-    "662 MB (67 files)"
+    "1.22 GB (130 files)"
   ],
   "formats": [
     ".json",
