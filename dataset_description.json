@@ -1,5 +1,5 @@
 {
-  "Name": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements (fNIRS)",
+  "Name": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -37,5 +37,5 @@
     "Centre National de la Recherche Scientifique, CNRS 80PRIME‐ 2020‐KinAImotion",
     "Université de Lille, PhD ministerial grant 2018"
   ],
-  "Version": "1.0.12"
+  "Version": "1.0.13"
 }
