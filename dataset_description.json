@@ -23,7 +23,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.5147920",
+      "DOI": "10.5281/zenodo.5147920",
       "URL": "https://zenodo.org/record/5147920"
     }
   ],
@@ -37,5 +37,5 @@
     "Centre National de la Recherche Scientifique, CNRS 80PRIME‐ 2020‐KinAImotion",
     "Université de Lille, PhD ministerial grant 2018"
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }

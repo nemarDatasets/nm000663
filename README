@@ -10,6 +10,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 Data set and code for the article "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Upper-Limb and Whole-Body Movements"
 
+
+## Citation and contact
+
+Guérin, Ségolène M. R., Vincent, Marion A., Delevoye-Turrell, Yvonne N.. "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements". https://zenodo.org/record/5147920. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: zenodo (zenodo:5147920)
@@ -19,6 +24,17 @@ Data set and code for the article "Effects of Motor Pacing on Frontal-Haemodynam
 - Publication year: 2021
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1111/psyp.14226 (Effects of motor pacing on frontal‐hemodynamic responses during continuous upper‐limb and whole‐body movements) [repository metadata (DOI in repository text)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The ethics committee of the University of Lille (France) approved the study (reference 2017- 8- S52)..
+
+
+## At a glance
+
+- 26 participant(s); 62 SNIRF recording(s); task(s): CD, WK; device (sidecar): Shimadzu FOIRE-3000/16; sampling 4.54545 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
