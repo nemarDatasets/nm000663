@@ -28,7 +28,7 @@ Guérin, Ségolène M. R., Vincent, Marion A., Delevoye-Turrell, Yvonne N.. "Eff
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: The ethics committee of the University of Lille (France) approved the study (reference 2017- 8- S52)..
 
 
@@ -98,3 +98,7 @@ Guérin, Ségolène M. R., Vincent, Marion A., Delevoye-Turrell, Yvonne N.. "Eff
 - Paper/report check, placement.n_channels: the paper states 18 (doi:10.1111/psyp.14226, page 6, paragraph 29); the deposited data show 43 (match note: the released files list 43 source-detector pairs). The data were kept as released (raw data are the reference).
 - Paper/report check, participants.n: the paper states 25 (doi:10.1111/psyp.14226, page 8 ; page 7, paragraph 41); the deposited data show 26 (match note: 25 included; 1 removed for a headset shift, 9 for poor optical coupling; final analysed N = 15 (power analysis 12 + 3 spare). The release holds 26 subjects (52 recordings), one more than the paper rep [...]). The data were kept as released (raw data are the reference).
 - Time unit: the SNIRF files of all 52 recordings declare the time unit 'unknown'. Read as seconds, their time axes give a sampling rate of 4.5455 Hz; no evidence supports milliseconds, and the time axes can be read as seconds. Signal data were not changed.
+
+## Source files not included in this release
+
+The original upstream files that the BIDS conversion was made from (4 x .zip) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
