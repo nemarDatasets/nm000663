@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements",
-  "description": "This dataset contains frontal functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing continuous, metronome-paced circle drawing on a touchscreen and steady-state walking (stepping on the spot). It was collected to examine how motor pacing affects frontal haemodynamic responses during finger and whole-body movements. The data are a BIDS-NIRS (SNIRF) conversion of a public Zenodo release covering 26 participants and 52 recordings.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu FOIRE-3000/16 system at 780, 805 and 830 nm (4.54545 Hz in the deposited files). The montage followed the 10-20 system over bilateral orbitofrontal/frontopolar cortex. Participants performed circle drawing (CD) and walking (WK) tasks paced by a metronome at three tempi.",
+  "description": "This dataset contains frontal functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing continuous, metronome-paced circle drawing and walking (stepping on the spot) at several tempi. It examines how motor pacing affects frontal haemodynamic responses during finger and whole-body movements. Data are provided in BIDS-NIRS format (SNIRF) as a conversion of the public Zenodo release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu FOIRE-3000/16 system at 780, 805 and 830 nm (sampling 4.54545 Hz) over bilateral orbitofrontal/frontopolar cortex using a 10-20 based montage. Participants performed circle drawing on a touchscreen and steady-state walking, each paced by a metronome at three tempi. Raw CW intensity signals were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,10 +51,7 @@
       "term": "circle drawing"
     },
     {
-      "term": "haemodynamic response"
-    },
-    {
-      "term": "motion capture"
+      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -120,5 +117,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6d017cc0e91e0f21ff675787187ef908b8f8d1afadf447447552a41d31daedf1"
+  "source_hash": "4c22dbc8b41e6c4f6474d262e0365f14cd733f1581fb74092c01bbb985e2a3f5"
 }
