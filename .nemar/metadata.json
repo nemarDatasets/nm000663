@@ -105,9 +105,10 @@
     "nirs"
   ],
   "sizes": [
-    "1.22 GB (130 files)"
+    "611 MB (52 SNIRF recordings, 12.23 h)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",

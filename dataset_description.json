@@ -10,7 +10,7 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.5147920",
-    "https://zenodo.org/record/5147920",
+    "https://zenodo.org/records/5147920",
     "https://doi.org/10.1111/psyp.14226"
   ],
   "GeneratedBy": [
@@ -24,12 +24,13 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.5147920",
-      "URL": "https://zenodo.org/record/5147920"
+      "URL": "https://doi.org/10.5281/zenodo.5147920",
+      "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/psyp.14226).",
+  "HowToAcknowledge": "Please cite Guérin, Ségolène M. R., Vincent, Marion A., & Delevoye-Turrell, Yvonne N. (2021), \"Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements\" (Zenodo Version 1, https://doi.org/10.5281/zenodo.5147920), Guérin et al. (2023, Psychophysiology, https://doi.org/10.1111/psyp.14226), and this NEMAR deposit.",
   "EthicsApprovals": [
-    "The ethics committee of the University of Lille (France) approved the study (reference 2017- 8- S52)."
+    "The ethics committee of the University of Lille (France) approved the study (reference 2017-8-S52)."
   ],
   "Funding": [
     "Agence Nationale de la Recherche, 11-EQPX-0023",
@@ -37,5 +38,5 @@
     "Centre National de la Recherche Scientifique, CNRS 80PRIME‐ 2020‐KinAImotion",
     "Université de Lille, PhD ministerial grant 2018"
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }
