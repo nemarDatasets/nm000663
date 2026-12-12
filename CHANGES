@@ -1,4 +1,4 @@
-1.0.18 2026-12-11
+1.0.18 2026-12-12
   - Pinned SourceDatasets to Zenodo Version 1 (DOI 10.5281/zenodo.5147920, URL https://doi.org/10.5281/zenodo.5147920, Version '1') and normalized verbatim EthicsApprovals reference spacing ('2017-8-S52') matching Guérin et al. (2023, doi:10.1111/psyp.14226).
   - Removed sourcedata/subject_map.tsv and redundant sourcedata/zenodo_5147920/ files (10 duplicate S320-S324 SNIRF copies and manifest tables) so the release tree holds only the 52 BIDS fNIRS recordings.
   - Reconciled README, sourcedata/README, code/README, code/qc/README, and .nemar/metadata.json (52 SNIRF recordings across 26 participants, 12.23 h; omitted upstream archives documented).
