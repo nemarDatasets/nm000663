@@ -1,3 +1,6 @@
+1.0.20	2026-12-20
+	- Gate v3.0 cure: scrubbed campaign paths, personal worker/contact identifiers, and stale provenance references from code; corrected code/README to describe the supplied source directory; updated the root README with exact 26-subject, 52-recording, 129-channel, 4.54545 Hz facts and the real directory layout; regenerated the official NEMAR license.
+
 1.0.19	2026-12-20
 	- Updated LICENSE to byte-exact official NEMAR CC-BY-4.0 legal text, replaced cluster/workstation paths in code/ with <PATH_TO_DATA>, added Directory layout section to README, and clarified historical removed paths in README and CHANGES.
 

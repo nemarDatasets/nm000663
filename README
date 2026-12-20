@@ -1,76 +1,44 @@
 # Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements
 
-Frontal continuous-wave fNIRS recordings during metronome-paced circle drawing and walking in healthy adults (Guérin, Vincent, & Delevoye-Turrell, 2021 / *Psychophysiology* 2023).
+NEMAR BIDS-NIRS release of frontal continuous-wave fNIRS recordings from the Zenodo Version 1 dataset (DOI: 10.5281/zenodo.5147920). The associated article is Guérin, Vincent, and Delevoye-Turrell (2023), *Psychophysiology*, DOI: 10.1111/psyp.14226.
 
-[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1111%2Fpsyp.14226-blue)](https://doi.org/10.1111/psyp.14226)
+## Dataset contents
 
-NEMAR BIDS-NIRS (BIDS 1.10.0, SNIRF) release of the fNIRS recordings from the public Zenodo Version 1 dataset `10.5281/zenodo.5147920`. Separate upstream behavioural, motion-capture, and R analysis archives remain at the cited Zenodo record.
+- Subjects: exactly 26 participants, `sub-301` through `sub-326`.
+- Sessions: none; no `ses-*` directories are present.
+- Recordings: exactly 52 raw SNIRF recordings, two per subject: one `task-CD` circle-drawing recording and one `task-WK` walking/stepping recording, each with `run-1`.
+- Channels: every one of the 52 recordings has exactly 129 rows in its corresponding `*_channels.tsv` file. There are no other raw recording channel counts.
+- Sampling: every one of the 52 recordings has `SamplingFrequency` exactly `4.54545` Hz in its `*_nirs.json` sidecar. No other raw sampling rate is present.
+- Data: continuous-wave light-intensity fNIRS from a Shimadzu FOIRE-3000/16 system; the signal files are unfiltered and not resampled in this release.
+- There are no root or subject-level `*_scans.tsv` files.
 
-## Original description (repository metadata)
+`participants.tsv` contains only `participant_id`; `participants.json` documents that field. No ages, exact dates, or crosswalk columns are distributed. The ethics approval recorded in `dataset_description.json` is from the University of Lille (France), reference 2017-8-S52. The source dataset is pinned to Zenodo Version 1.
 
-Data set and code for the article "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Upper-Limb and Whole-Body Movements".
+## Source and code
 
-## Citation and contact
+`sourcedata/` contains only the upstream provenance and licence notes: `sourcedata/README` and `sourcedata/LICENCE-source.txt`. The upstream archives and non-fNIRS source files are not present in this checkout. `code/` contains the conversion snapshot, processing pipeline, QC tools, paper-match notes, and review reports; its scripts accept source and output locations through command-line arguments or environment configuration. No archive or recording has been removed by this cure.
 
-Guérin, Ségolène M. R., Vincent, Marion A., & Delevoye-Turrell, Yvonne N. (2021). "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements" (Version 1). Zenodo, `doi:10.5281/zenodo.5147920` (https://doi.org/10.5281/zenodo.5147920, CC-BY-4.0). Companion article: Guérin, S. M. R., Vincent, M. A., & Delevoye-Turrell, Y. N. (2023). Effects of motor pacing on frontal-hemodynamic responses during continuous upper-limb and whole-body movements. *Psychophysiology*, 60(5), e14226 (https://doi.org/10.1111/psyp.14226).
+## Derivatives
 
-## Source
-
-- Repository: Zenodo (`zenodo:5147920`, Version 1, published 2021-07-30; concept record `5147919`)
-- Dataset DOI: https://doi.org/10.5281/zenodo.5147920
-- URL: https://zenodo.org/records/5147920
-- Creators (repository metadata): Guérin, Ségolène M. R.; Vincent, Marion A.; Delevoye-Turrell, Yvonne N.
-- Publication year: 2021
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: https://doi.org/10.1111/psyp.14226 (*Psychophysiology*, 2023, 60(5), e14226)
-
-## Licence and ethics status (2026-12-11)
-
-- Licence recorded for this deposit: `CC-BY-4.0` (matching the open licence stated by Zenodo Version 1 `10.5281/zenodo.5147920`).
-- Ethics approvals recorded in `dataset_description.json`: `"The ethics committee of the University of Lille (France) approved the study (reference 2017-8-S52)."` (verbatim from Guérin et al., 2023, Section 2.1, `doi:10.1111/psyp.14226`).
-- Informed consent (Guérin et al., 2023, Section 2.1): `"After reading the information sheet, each participant was invited to provide written informed consent."`
-
-## At a glance
-
-- 26 participants; 52 SNIRF recordings (12.23 hours total; 2 recordings per participant: `task-CD` and `task-WK`); device: Shimadzu FOIRE-3000/16 continuous-wave fNIRS (780, 805, and 830 nm; 14 sources, 15 detectors, 43 source-detector pairs = 129 channels; 4.54545 Hz).
-
-## Contents of this BIDS release and omitted upstream archives
-
-- Recordings converted: 52 of 52 raw fNIRS `.snirf` recordings from the upstream release across 26 participants (`12.226 h` total duration).
-- Tasks (`task-*` BIDS entities): `CD` = circle drawing on a touchscreen (`26` runs), `WK` = steady-state walking / stepping on the spot (`26` runs), each paced by an auditory metronome across tempo conditions (`trial_type` stimulus codes `1`–`9`; `988` deduplicated events across the 52 runs).
-- Signal type: raw continuous-wave light intensity (`SNIRF dataType 1`, BIDS channel type `NIRSCWAMPLITUDE`, 129 channels per recording = 6,708 channel time series total).
-- Omitted upstream archives and files: the four upstream Zenodo ZIP archives (`nirs_data.zip`, `behaviour_data.zip`, `motion_capture_data.zip`, `scripts.zip` containing 26 behavioural `.csv` files, motion-capture files, 3 `.R` / 2 `.Rmd` scripts, and 1 `.cfg` file), the 10 duplicate `S320`–`S324` `.snirf` copies and participant crosswalk tables are omitted from this fNIRS BIDS release and remain available at https://doi.org/10.5281/zenodo.5147920.
-
-## Participants and reconciliation with Guérin et al. (2023)
-
-- `participants.tsv` lists the 26 participants (`participant_id` only; no per-participant demographic spreadsheet is distributed in the upstream Zenodo deposit). Group demographics reported in Guérin et al. (2023, Section 2.1): healthy right-handed and right-footed adults aged 18–35 years (mean age 26 ± 4.2 years).
-- Cohort size note: the upstream Zenodo `nirs_data.zip` archive deposits raw SNIRF recordings for 26 participants (52 recordings), whereas Guérin et al. (2023, Section 2.1 & Section 2.4) report 25 recruited participants, with 1 excluded due to headset shift and 9 excluded for insufficient optical coupling across the dense hair montage (final analysed sample `N = 15`). All 26 participants present in the public Zenodo archive are retained in BIDS.
-
-## Conversion and SNIRF metadata hygiene
-
-- Each upstream `.snirf` file was copied with raw `dataTimeSeries`, `time`, `probe`, `stim`, and `aux` arrays preserved without filtering, resampling, cropping, or rescaling.
-- In `/nirs/metaDataTags`, `SubjectID` was set to the BIDS participant label, `MeasurementDate` was coarsened to `2021-01-01` (1 January of the recording year), and non-allowlisted tags were dropped. No participant crosswalk table is included in this repository.
-- All 52 SNIRF recordings open cleanly with `mne.io.read_raw_snirf`.
-- Probe positions: 3D optode coordinates from the SNIRF probe group are preserved in `*_optodes.tsv` with `coordsystem.json` set to `Other`.
-- Events: `988` unique stimulus onsets across the 52 `*_events.tsv` files (duplicate Homer3-style stim rows deduplicated in `*_events.tsv` and `416` single-zero empty-condition placeholders excluded).
-
-## Known differences between raw SNIRF headers and paper text
-
-- Sampling frequency: the raw SNIRF time vectors in Zenodo `10.5281/zenodo.5147920` run at `4.54545 Hz` (`220 ms` sample period; `TimeUnit` declared `'unknown'` in SNIRF headers and interpreted as seconds), whereas Guérin et al. (2023) report `2.27 Hz` (half rate).
-- Optode/channel count: the raw SNIRF files record the full `14`-source, `15`-detector, `43`-pair (`129`-channel) FOIRE-3000 configuration, whereas Guérin et al. (2023) analyse the `11`-source, `11`-detector, `18`-pair prefrontal subset (Table 1).
-
-## Derivatives, code, and quality checks
-
-- `derivatives/neuralreport/`: 4-file automated signal quality-control report (`dataset_description.json`, `README.md`, `summary.json`, `report.html`) generated by `NeuralReport` across all 52 SNIRF files.
-- `derivatives/fnirs-montage/`: 10-20 / `fsaverage` montage projection derivative (59 text/JSON/TSV files).
-- `sourcedata/README` and `sourcedata/LICENCE-source.txt`: upstream Zenodo Version 1 provenance and `CC-BY-4.0` licence record.
-- `code/`: conversion scripts (`code/conversion/`), processing pipeline (`code/processing/`), paper-match audit (`code/paper_match/`), and channel/unit quality summaries (`code/qc/`, 0 outlier recordings).
+- `derivatives/fnirs-montage/` contains the optode/channel montage projection, including `montage_recordings.tsv`, `montages.tsv`, one montage channel table, and per-subject fsaverage optode/coordinate files.
+- `derivatives/neuralreport/` contains `dataset_description.json`, `README.md`, `summary.json`, and `report.html` for the automated QC report.
 
 ## Directory layout
 
-- `dataset_description.json`, `participants.tsv`, `participants.json`, `README`, `CHANGES`, `LICENSE` (`CC-BY-4.0`)
-- `sub-301/`..`sub-326/nirs/`: `26` participant directories containing `52` `.snirf` recordings (`task-CD` and `task-WK`, `4.54545 Hz`, `129` channels per recording) with `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`
-- `sourcedata/`: upstream provenance and license notes (`sourcedata/README`, `sourcedata/LICENCE-source.txt`)
-- `code/`: conversion, processing, paper-match, and quality-check scripts
-- `derivatives/fnirs-montage/` and `derivatives/neuralreport/`: montage projection files and 4-file NeuralReport QC summary (`dataset_description.json`, `README.md`, `summary.json`, `report.html`).
+```text
+dataset_description.json  participants.tsv  participants.json
+README  CHANGES  LICENSE
+sub-301/ ... sub-326/
+  nirs/*_nirs.snirf  *_nirs.json  *_channels.tsv  *_events.tsv
+  nirs/*_optodes.tsv  *_coordsystem.json
+task-CD_events.json  task-WK_events.json
+sourcedata/README  sourcedata/LICENCE-source.txt
+code/README  code/conversion/  code/pipeline/  code/processing/
+code/paper_match/  code/qc/  code/review/  code/track2/  code/summary.json
+derivatives/fnirs-montage/
+derivatives/neuralreport/
+```
 
+## Licence and citation
+
+This deposit is licensed under `CC-BY-4.0`; see `LICENSE`. Please cite the Zenodo source dataset, the associated article, and this NEMAR deposit. The source and article links are recorded in `dataset_description.json`.
