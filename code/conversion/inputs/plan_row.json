@@ -13,6 +13,6 @@
  "size_gb": "0.35",
  "n_files": "14",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/zenodo/5147920",
+ "local_path": "<PATH_TO_DATA>",
  "title": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements"
 }

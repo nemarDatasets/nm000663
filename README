@@ -39,7 +39,7 @@ Guérin, Ségolène M. R., Vincent, Marion A., & Delevoye-Turrell, Yvonne N. (20
 - Recordings converted: 52 of 52 raw fNIRS `.snirf` recordings from the upstream release across 26 participants (`12.226 h` total duration).
 - Tasks (`task-*` BIDS entities): `CD` = circle drawing on a touchscreen (`26` runs), `WK` = steady-state walking / stepping on the spot (`26` runs), each paced by an auditory metronome across tempo conditions (`trial_type` stimulus codes `1`–`9`; `988` deduplicated events across the 52 runs).
 - Signal type: raw continuous-wave light intensity (`SNIRF dataType 1`, BIDS channel type `NIRSCWAMPLITUDE`, 129 channels per recording = 6,708 channel time series total).
-- Omitted upstream archives and files: the four upstream Zenodo ZIP archives (`nirs_data.zip`, `behaviour_data.zip`, `motion_capture_data.zip`, `scripts.zip` containing 26 behavioural `.csv` files, motion-capture files, 3 `.R` / 2 `.Rmd` scripts, and 1 `.cfg` file), the 10 duplicate `S320`–`S324` `.snirf` copies formerly placed under `sourcedata/zenodo_5147920/`, and `sourcedata/subject_map.tsv` are omitted from this fNIRS BIDS release and remain available at https://doi.org/10.5281/zenodo.5147920.
+- Omitted upstream archives and files: the four upstream Zenodo ZIP archives (`nirs_data.zip`, `behaviour_data.zip`, `motion_capture_data.zip`, `scripts.zip` containing 26 behavioural `.csv` files, motion-capture files, 3 `.R` / 2 `.Rmd` scripts, and 1 `.cfg` file), the 10 duplicate `S320`–`S324` `.snirf` copies and participant crosswalk tables are omitted from this fNIRS BIDS release and remain available at https://doi.org/10.5281/zenodo.5147920.
 
 ## Participants and reconciliation with Guérin et al. (2023)
 
@@ -49,7 +49,7 @@ Guérin, Ségolène M. R., Vincent, Marion A., & Delevoye-Turrell, Yvonne N. (20
 ## Conversion and SNIRF metadata hygiene
 
 - Each upstream `.snirf` file was copied with raw `dataTimeSeries`, `time`, `probe`, `stim`, and `aux` arrays preserved without filtering, resampling, cropping, or rescaling.
-- In `/nirs/metaDataTags`, `SubjectID` was set to the BIDS participant label, `MeasurementDate` was coarsened to `2021-01-01` (1 January of the recording year), and non-allowlisted tags were dropped. `sourcedata/subject_map.tsv` is omitted from this public repository.
+- In `/nirs/metaDataTags`, `SubjectID` was set to the BIDS participant label, `MeasurementDate` was coarsened to `2021-01-01` (1 January of the recording year), and non-allowlisted tags were dropped. No participant crosswalk table is included in this repository.
 - All 52 SNIRF recordings open cleanly with `mne.io.read_raw_snirf`.
 - Probe positions: 3D optode coordinates from the SNIRF probe group are preserved in `*_optodes.tsv` with `coordsystem.json` set to `Other`.
 - Events: `988` unique stimulus onsets across the 52 `*_events.tsv` files (duplicate Homer3-style stim rows deduplicated in `*_events.tsv` and `416` single-zero empty-condition placeholders excluded).
@@ -65,3 +65,12 @@ Guérin, Ségolène M. R., Vincent, Marion A., & Delevoye-Turrell, Yvonne N. (20
 - `derivatives/fnirs-montage/`: 10-20 / `fsaverage` montage projection derivative (59 text/JSON/TSV files).
 - `sourcedata/README` and `sourcedata/LICENCE-source.txt`: upstream Zenodo Version 1 provenance and `CC-BY-4.0` licence record.
 - `code/`: conversion scripts (`code/conversion/`), processing pipeline (`code/processing/`), paper-match audit (`code/paper_match/`), and channel/unit quality summaries (`code/qc/`, 0 outlier recordings).
+
+## Directory layout
+
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `README`, `CHANGES`, `LICENSE` (`CC-BY-4.0`)
+- `sub-301/`..`sub-326/nirs/`: `26` participant directories containing `52` `.snirf` recordings (`task-CD` and `task-WK`, `4.54545 Hz`, `129` channels per recording) with `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`
+- `sourcedata/`: upstream provenance and license notes (`sourcedata/README`, `sourcedata/LICENCE-source.txt`)
+- `code/`: conversion, processing, paper-match, and quality-check scripts
+- `derivatives/fnirs-montage/` and `derivatives/neuralreport/`: montage projection files and 4-file NeuralReport QC summary (`dataset_description.json`, `README.md`, `summary.json`, `report.html`).
+
