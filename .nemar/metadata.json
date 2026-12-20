@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements",
-  "description": "Frontal continuous-wave fNIRS recordings from 26 healthy adults performing metronome-paced circle drawing on a touchscreen and steady-state walking or stepping on the spot. The paradigm examines how auditory motor pacing at different tempi affects prefrontal haemodynamic responses during continuous finger and whole-body movements. This BIDS-NIRS release converts the raw SNIRF recordings from the public Zenodo deposit and includes quality-control and montage-projection derivatives.",
-  "methods_description": "Recordings used a Shimadzu FOIRE-3000/16 continuous-wave fNIRS system (780, 805 and 830 nm; 14 sources, 15 detectors, 129 channels; 4.54545 Hz). Each participant completed two tasks, circle drawing (CD) and walking (WK), paced by an auditory metronome across several tempo conditions. Raw SNIRF data were preserved without filtering or resampling.",
+  "description": "This dataset provides frontal continuous-wave fNIRS recordings from 26 participants performing continuous circle-drawing (finger) and walking/stepping (whole-body) movements, used to examine how motor pacing affects frontal haemodynamic responses. Data were acquired with a Shimadzu FOIRE-3000/16 system and are released in BIDS-NIRS format as unfiltered SNIRF files with 129 channels at 4.54545 Hz. Derivatives include an optode/channel montage projection and an automated QC report.",
+  "methods_description": "Continuous-wave fNIRS light-intensity data were recorded with a Shimadzu FOIRE-3000/16 system at 4.54545 Hz across 129 channels. Each of the 26 participants completed one circle-drawing (task-CD) and one walking/stepping (task-WK) recording. Signals are unfiltered and not resampled.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,15 +43,16 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "Walking",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+      "term": "hemodynamic response"
+    },
+    {
+      "term": "whole-body movement"
     },
     {
       "term": "circle drawing"
     },
     {
-      "term": "hemodynamic response"
+      "term": "walking"
     }
   ],
   "related_identifiers": [
@@ -118,5 +119,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "cc5a94ee7baf6ee591667652039f774d4f34dcc24dbe6a1c73522b14e8c42543"
+  "source_hash": "fa19c49af38a57a01079af0749490404d93d78e9fbcdf291f7b9cdcf562f7cf1"
 }
