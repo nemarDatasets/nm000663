@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements",
-  "description": "Continuous-wave fNIRS recordings from 26 healthy adults performing metronome-paced circle drawing on a touchscreen and steady-state walking or stepping on the spot. Auditory metronome tempo conditions were varied to examine how motor pacing affects frontal haemodynamic responses during continuous finger and whole-body movements. The release is a BIDS-NIRS (SNIRF) conversion of the fNIRS data from the public Zenodo deposit, with derivative quality-control reports and montage projections.",
-  "methods_description": "Frontal fNIRS was recorded with a Shimadzu FOIRE-3000/16 continuous-wave system (780, 805 and 830 nm; 14 sources, 15 detectors, 43 pairs, 129 channels; 4.54545 Hz). Participants performed circle drawing (CD) and walking (WK) tasks paced by an auditory metronome across several tempo conditions. Raw SNIRF data were preserved without filtering or resampling during BIDS conversion.",
+  "description": "Frontal continuous-wave fNIRS recordings from 26 healthy adults performing metronome-paced circle drawing on a touchscreen and steady-state walking or stepping on the spot. The paradigm examines how auditory motor pacing at different tempi affects prefrontal haemodynamic responses during continuous finger and whole-body movements. This BIDS-NIRS release converts the raw SNIRF recordings from the public Zenodo deposit and includes quality-control and montage-projection derivatives.",
+  "methods_description": "Recordings used a Shimadzu FOIRE-3000/16 continuous-wave fNIRS system (780, 805 and 830 nm; 14 sources, 15 detectors, 129 channels; 4.54545 Hz). Each participant completed two tasks, circle drawing (CD) and walking (WK), paced by an auditory metronome across several tempo conditions. Raw SNIRF data were preserved without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -49,9 +49,6 @@
     },
     {
       "term": "circle drawing"
-    },
-    {
-      "term": "metronome"
     },
     {
       "term": "hemodynamic response"
@@ -121,5 +118,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6f14fbec4c32bbe810b01587d583abe52f448110379af13ea80c35e66aabcdc0"
+  "source_hash": "cc5a94ee7baf6ee591667652039f774d4f34dcc24dbe6a1c73522b14e8c42543"
 }
