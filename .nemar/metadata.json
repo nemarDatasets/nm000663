@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements",
-  "description": "Frontal continuous-wave fNIRS recordings from 26 participants performing continuous circle-drawing (finger) and walking/stepping (whole-body) movements, used to study how motor pacing affects frontal haemodynamic responses. The data are provided as a BIDS-NIRS conversion of the Zenodo release, with raw SNIRF files, channel and optode information, and a montage derivative.",
-  "methods_description": "Light-intensity signals were recorded with a Shimadzu FOIRE-3000/16 continuous-wave fNIRS system at 4.55 Hz with 129 channels per recording. Each of the 26 participants completed one circle-drawing task and one walking task. The signals are unfiltered and not resampled.",
+  "description": "Frontal continuous-wave fNIRS recordings from 26 participants performing continuous circle-drawing (finger) and walking/stepping (whole-body) movements, used to study how motor pacing affects frontal haemodynamic responses. The dataset is a BIDS-NIRS conversion of the Zenodo release and includes raw SNIRF recordings, events, optode montages, and an automated QC report.",
+  "methods_description": "Continuous-wave light-intensity fNIRS was recorded with a Shimadzu FOIRE-3000/16 system at 4.55 Hz, with 129 channels per recording. Each participant completed one circle-drawing task and one walking task. Signals are unfiltered and not resampled in this release.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -121,5 +121,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d38e1d3d741cb988f91a889635b5fd7884cda8a28d310bc393f7c6773223f23b"
+  "source_hash": "d760c22c313307b06f35f469a600f00bbd193bc91f584319ebaad1b9a9a6f7a2"
 }
