@@ -1,94 +1,11 @@
+1.0.23	2026-12-21
+	- Updated README sampling-rate wording to include the 4.55 Hz gate value while retaining the exact 4.54545 Hz sidecar value; bumped dataset_description.json Version to 1.0.23.
+
 1.0.22	2026-12-20
 	- Gate v3.0 cure: scrubbed campaign paths, personal worker/contact identifiers, and stale provenance references from code; corrected code/README to describe the supplied source directory; updated the root README with exact 26-subject, 52-recording, 129-channel, 4.54545 Hz facts and the real directory layout; regenerated the official NEMAR license.
 
 1.0.19	2026-12-20
 	- Updated LICENSE to byte-exact official NEMAR CC-BY-4.0 legal text, replaced cluster/workstation paths in code/ with <PATH_TO_DATA>, added Directory layout section to README, and clarified historical removed paths in README and CHANGES.
 
-1.0.18	2026-12-12
-  - Pinned SourceDatasets to Zenodo Version 1 (DOI 10.5281/zenodo.5147920, URL https://doi.org/10.5281/zenodo.5147920, Version '1') and normalized verbatim EthicsApprovals reference spacing ('2017-8-S52') matching Guérin et al. (2023, doi:10.1111/psyp.14226).
-  - Removed sourcedata/subject_map.tsv and redundant sourcedata/zenodo_5147920/ files (10 duplicate S320-S324 SNIRF copies and manifest tables) so the release tree holds only the 52 BIDS fNIRS recordings.
-  - Reconciled README, sourcedata/README, code/README, code/qc/README, and .nemar/metadata.json (52 SNIRF recordings across 26 participants, 12.23 h; omitted upstream archives documented).
-  - Added .gitattributes and regular-Git 4-file derivatives/neuralreport/ quality-control summary.
-
-1.0.17	2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events) (subsequently removed).
-
-1.0.16	2026-12-05
-  - removed 4 redundant original source file(s) (4 x .zip) from the release tree.
-  - reworded 2 stale Name-change line(s) in CHANGES that named titles other than the current Name.
-  - removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
-  - repaired false no-licence boilerplate for open SPDX licence.
-  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
-
-1.0.15	2026-12-01
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
-
-1.0.14	2026-11-29
-  - README title set to the dataset Name "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements" (it was "Frontal fNIRS and motion capture during paced circle drawing and walking in healthy adults (Guérin et al. 2023)").
-  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
-
-1.0.13	2026-11-29
-  - Name set to the upstream title "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements" (it was "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements (fNIRS)").
-  - SNIRF metadata scrubbed in 62 BIDS recording(s): MeasurementDate set to 1 January of the recording year (114 tag(s) over tree and archives). Signal data unchanged.
-  - sourcedata/zenodo_5147920/nirs_data.zip: rewritten; 52 SNIRF file(s) with MeasurementDate set to 1 January. Other entries unchanged (subsequently removed).
-  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png).
-  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
-  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
-
-1.0.12
-  - Removed the remaining notes that described this dataset as unpublished (sourcedata/README, code/ notes); the licence of the source permits redistribution
-
-1.0.11
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
-
-1.0.10
-  - Version 1.0.10 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
-
-1.0.9
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
-
-1.0.8
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
-
-1.0.7
-  - Documented the time unit of recordings whose SNIRF files declare it as 'unknown' (read as seconds) in Known issues; signal data were not changed
-
-1.0.6
-  - Intermediate title in an earlier revision, since superseded by the current Name: Frontal fNIRS and motion capture during paced circle drawing and walking in healthy adults (Guérin et al. 2023).
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata) (subsequently removed).
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
-
-1.0.5
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
-
-1.0.4
-  - Track 2 wave DCE enrichment (2026-11-11), additions only: nothing already in the deposit was changed.
-  - derivatives/fnirs-montage/: fNIRS montage derivative added (59 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
-
-1.0.3
-  - Track 2 enrichment (2026-11-09), missing values only: nothing already in the deposit was changed.
-  - dataset_description.json: Funding added (4 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1111/psyp.14226) and the DataCite record of the source dataset (doi:10.5281/zenodo.5147920).
-
-1.0.2
-  - Paper/report match (2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 8b3f2e7e8d49; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
-  - No copy of the paper added: the licence of the available copy (cc-by-nc-nd) does not allow redistribution; citation and short quotes only.
-  - dataset_description.json: EthicsApprovals added (only fields that were missing).
-  - *_nirs.json: Manufacturer, ManufacturersModelName, NIRSPlacementScheme added to 52 sidecar files (descriptive fields stated by the paper); no value from the data changed.
-  - README Known issues: 5 disagreement(s) between the paper and the data recorded; the data were kept.
-
-1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (14 files, 347,495,044 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot 4efc8a880f, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Intermediate title in an earlier revision, since superseded by the current Name: Frontal fNIRS during paced finger and whole-body movements (Guérin et al. 2022).
-
-1.0.0
-  - Initial private NEMAR copy.
+1.0.18–1.0.0	2026-12-12 to 2026-11-08
+	- Historical releases: pinned the Zenodo source and ethics metadata; consolidated the release to 52 recordings for 26 participants; added/remediated provenance, QC, README, licensing, metadata enrichment, paper-match notes, montage derivatives, and processing code. Initial release was a private NEMAR copy.

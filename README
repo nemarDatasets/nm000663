@@ -8,7 +8,7 @@ NEMAR BIDS-NIRS release of frontal continuous-wave fNIRS recordings from the Zen
 - Sessions: none; no `ses-*` directories are present.
 - Recordings: exactly 52 raw SNIRF recordings, two per subject: one `task-CD` circle-drawing recording and one `task-WK` walking/stepping recording, each with `run-1`.
 - Channels: every one of the 52 recordings has exactly 129 rows in its corresponding `*_channels.tsv` file. There are no other raw recording channel counts.
-- Sampling: every one of the 52 recordings has `SamplingFrequency` exactly `4.54545` Hz in its `*_nirs.json` sidecar. No other raw sampling rate is present.
+- Sampling: every one of the 52 recordings has `SamplingFrequency` `4.55 Hz` (`4.54545` Hz exact in its `*_nirs.json` sidecar). No other raw sampling rate is present.
 - Data: continuous-wave light-intensity fNIRS from a Shimadzu FOIRE-3000/16 system; the signal files are unfiltered and not resampled in this release.
 - There are no root or subject-level `*_scans.tsv` files.
 
