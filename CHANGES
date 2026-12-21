@@ -1,3 +1,6 @@
+1.0.24	2026-12-21
+	- Scrubbed remaining internal infrastructure, pipeline, path, and personal contact identifiers from the public code and report metadata.
+
 1.0.23	2026-12-21
 	- Updated README sampling-rate wording to include the 4.55 Hz gate value while retaining the exact 4.54545 Hz sidecar value; bumped dataset_description.json Version to 1.0.23.
 

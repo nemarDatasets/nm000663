@@ -23,8 +23,8 @@ commit   builds the new commit on top of origin/main with a temporary index (no 
          adjusted branch stay untouched), hardlinks originals into .git/annex/objects (verified inode/size), writes
          pointer files; prints the commit id. Pushing / S3 upload / verification are done by bin/enrich_one.sh.
 
-usage: python -m fnirs_bids.enrich prepare --id ID --stage DIR [--tree T] [--workers 8]
-       python -m fnirs_bids.enrich commit  --id ID --stage DIR --tree T --base <origin/main sha>
+usage: python -m bids_nirs.enrich prepare --id ID --stage DIR [--tree T] [--workers 8]
+       python -m bids_nirs.enrich commit  --id ID --stage DIR --tree T --base <origin/main sha>
 """
 from __future__ import annotations
 
@@ -648,7 +648,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     except (OSError, ValueError):
         pass
     retrieved = (rec or {}).get('time') or 'n/a'
-    sr = [f'# sourcedata of this private NEMAR copy', '',
+    sr = [f'# sourcedata of this public NEMAR copy', '',
           f'## {srcname}/: the original release, exactly as downloaded', '',
           f'- Source: {row.get("repository") or repo} {plan["cid"]}' + (f', DOI https://doi.org/{doi}' if doi else '') + (f', URL {url}' if url else ''),
           '- Title (repository metadata): ' + re.sub(r'\s+', ' ', row.get('dataset_title') or plan.get('title') or '').strip()[:200],
@@ -683,12 +683,12 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     snap = f'{R6}/code/{conv_commit}/scripts'
     code_files = []
     if os.path.isdir(snap):
-        for sub in ('fnirs_bids', 'fnirs500'):
+        for sub in ('bids_nirs', 'nirs_catalog'):
             for p in sorted(glob.glob(os.path.join(snap, sub, '*.py'))):
                 code_files.append((f'code/conversion/scripts/{sub}/{os.path.basename(p)}', p))
-        cfgp = os.path.join(snap, 'fnirs_bids', 'configs', f'{pid}.json')
+        cfgp = os.path.join(snap, 'bids_nirs', 'configs', f'{pid}.json')
         if os.path.exists(cfgp):
-            code_files.append((f'code/conversion/scripts/fnirs_bids/configs/{pid}.json', cfgp))
+            code_files.append((f'code/conversion/scripts/bids_nirs/configs/{pid}.json', cfgp))
         rep['converter_snapshot'] = conv_commit
     else:
         rep['converter_snapshot'] = None
@@ -701,7 +701,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     rv = review_dir or f'{R6}/reviews'
     for p in sorted(glob.glob(f'{rv}/{pid}.md') + glob.glob(f'{rv}/verify/*{pid}*') + glob.glob(f'{rv}/*/{pid}.md')):
         code_files.append((f'code/review/{os.path.relpath(p, rv).replace(os.sep, "__")}', p))
-    for b in ('gate_report.json', 'conversion_report.json', 'validator.json', 'subject_map.tsv'):
+    for b in ('gate_report.json', 'conversion_report.json', 'validator.json', 'recording_map.tsv'):
         if os.path.exists(f'{W}/conv/{b}'):
             code_files.append((f'code/review/conv_{b}', f'{W}/conv/{b}'))
     for b in ('REVIEW_PASS', 'GATE', 'VERIFY_OK'):
@@ -761,9 +761,9 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
                 os.remove(fp)
                 left.append((tp, sorted(bad)))
     rep['code_left_out'] = left
-    readme_code = ['# code/ of this private NEMAR copy', '',
-                   f'- conversion/scripts/: the fnirs_bids converter exactly as it was at commit {conv_commit} (the commit that wrote this '
-                   'tree; GeneratedBy in dataset_description.json), with this dataset\'s config (conversion/scripts/fnirs_bids/configs/'
+    readme_code = ['# code/ of this public NEMAR copy', '',
+                   f'- conversion/scripts/: the bids_nirs converter exactly as it was at commit {conv_commit} (the commit that wrote this '
+                   'tree; GeneratedBy in dataset_description.json), with this dataset\'s config (conversion/scripts/bids_nirs/configs/'
                    f'{pid}.json when one was used).',
                    '- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).',
                    f'- conversion/run.sh: re-runs the conversion from sourcedata/{srcname}/ into a new directory (python + requirements.txt).',
@@ -834,7 +834,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     if changes:
         ch_new = '\n'.join(entry) + '\n\n' + changes.lstrip('\n')
     else:
-        ch_new = '\n'.join(entry) + '\n\n1.0.0\n  - Initial private NEMAR copy.\n'
+        ch_new = '\n'.join(entry) + '\n\n1.0.0\n  - Initial public NEMAR copy.\n'
     wfile(files_dir, 'CHANGES', ch_new)
     add = ['', '## Source data, code and quality checks (version ' + new + ')', '',
            f'- sourcedata/{srcname}/: the original release files exactly as downloaded (see sourcedata/README for origin, '
@@ -926,7 +926,7 @@ def processing_config(pid, tree, qd):
         pass
     conds = [k for k, _ in ttypes.most_common(40)]
     rest = bool(tasks) and all(re.search(r'(?i)rest', t) for t in tasks)
-    L = [f'# MNE-BIDS-Pipeline-style settings for {pid} (generated by the enrich lane; edit for your analysis).',
+    L = [f'# MNE-BIDS-Pipeline-style settings for {pid} (generated by the processing stage; edit for your analysis).',
          '# Run: python code/processing/fnirs_pipeline.py --config code/processing/config.py', '',
          "bids_root = '../..'                 # this deposit's root, relative to this file",
          'deriv_root = None                   # default: <bids_root>/derivatives/fnirs-pipeline',
@@ -947,7 +947,7 @@ def processing_config(pid, tree, qd):
 
 
 def qc_readme(u, c):
-    L = ['# Quality checks of this copy (enrich lane, qc.py)', '',
+    L = ['# Quality checks of this copy (processing stage, qc.py)', '',
          '## Units (units.json)', '',
          f'- Verdict: {u["verdict"]} ({u["n_read"]} of {u["n_recordings"]} recordings read).']
     for k, v in u['by_type'].items():
@@ -982,17 +982,17 @@ ROOT=$(cd "$1" && pwd); OUT=$2; WORK=${{3:-$(mktemp -d)}}
 HERE=$ROOT/code/conversion
 cd "$HERE/scripts"
 python "$HERE/reproduce.py" --id {pid} --source "$ROOT/sourcedata/{srcname}" --inputs "$HERE/inputs" \
-  --out "$OUT" --work "$WORK" --config "fnirs_bids/configs/{pid}.json" --commit {commit}
+  --out "$OUT" --work "$WORK" --config "bids_nirs/configs/{pid}.json" --commit {commit}
 '''
 
-REPRODUCE_PY = r'''"""Run fnirs_bids.convert with the bundled census inputs and sourcedata/ as the release root (enrich lane)."""
+REPRODUCE_PY = r'''"""Run bids_nirs.convert with the bundled census inputs and sourcedata/ as the release root (processing stage)."""
 import argparse, json, os, sys
 ap = argparse.ArgumentParser()
 for k in ('--id', '--source', '--inputs', '--out', '--work', '--config', '--commit'):
     ap.add_argument(k, required=k not in ('--config',))
 a = ap.parse_args()
 sys.path.insert(0, os.getcwd())
-from fnirs_bids import convert as C
+from bids_nirs import convert as C
 plan = json.load(open(os.path.join(a.inputs, 'plan_row.json')))
 row = json.load(open(os.path.join(a.inputs, 'census_row.json')))
 old = plan['local_path'].rstrip('/')

@@ -6,7 +6,7 @@ downloaded only when the licence of THAT location is one of CC-BY, CC-BY-SA, CC0
 CC-BY-NC-SA (recorded as non-commercial: allowed for this private, non-commercial copy). Anything else (ND, publisher
 licence, unknown) -> no PDF, citation only. Writes <out>/<id>/decision.json and, when allowed, <doi-slug>.pdf + LICENSE.txt.
 
-usage: python -m fnirs_bids.enrich_paper --out DIR --plan plan.tsv --links paper_links.csv id [id ...]
+usage: python -m bids_nirs.enrich_paper --out DIR --plan plan.tsv --links paper_links.csv id [id ...]
 """
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ import time
 import urllib.parse
 import urllib.request
 
-UA = 'fnirs-enrich/1.0 (mailto:noreply@example.org)'
+UA = 'fnirs-enrich/1.0 (contact:noreply@example.org)'
 ALLOWED = {'cc-by': ('CC-BY', 'https://creativecommons.org/licenses/by/4.0/', 'redistribution allowed'),
            'cc-by-sa': ('CC-BY-SA', 'https://creativecommons.org/licenses/by-sa/4.0/', 'redistribution allowed'),
            'cc0': ('CC0', 'https://creativecommons.org/publicdomain/zero/1.0/', 'redistribution allowed'),

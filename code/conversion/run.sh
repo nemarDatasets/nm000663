@@ -9,4 +9,4 @@ ROOT=$(cd "$1" && pwd); OUT=$2; WORK=${3:-$(mktemp -d)}
 HERE=$ROOT/code/conversion
 cd "$HERE/scripts"
 python "$HERE/reproduce.py" --id zenodo_5147920 --source "$ROOT/sourcedata/zenodo_5147920" --inputs "$HERE/inputs" \
-  --out "$OUT" --work "$WORK" --config "fnirs_bids/configs/zenodo_5147920.json" --commit 4efc8a880f
+  --out "$OUT" --work "$WORK" --config "bids_nirs/configs/zenodo_5147920.json" --commit 4efc8a880f

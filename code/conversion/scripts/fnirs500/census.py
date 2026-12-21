@@ -86,7 +86,7 @@ DEVICE_RX = [
     ('Wearable/custom', r'custom[- ]built|in[- ]house\s+(?:fnirs|nirs)|wearable\s+fnirs'),
 ]
 DEVICE_RXC = [(lab, re.compile(rx, re.I)) for lab, rx in DEVICE_RX]
-MODALITY_RX = [('EEG', r'\beeg\b|electroencephalo'), ('fMRI', r'\bfmri\b|functional mri|\bbold\b'), ('MRI', r'\bmri\b|\bt1w\b|anat/'),
+MODALITY_RX = [('EEG', r'\beeg\b|electroenshared_storagealo'), ('fMRI', r'\bfmri\b|functional mri|\bbold\b'), ('MRI', r'\bmri\b|\bt1w\b|anat/'),
                ('ECG', r'\becg\b|\bekg\b|electrocardio|heart rate'), ('EMG', r'\bemg\b|electromyo'), ('eye-tracking', r'eye[- ]?track|gaze|pupil'),
                ('EDA', r'\beda\b|\bgsr\b|skin conductance|electrodermal'), ('motion/IMU', r'accelerom|\bimu\b|motion capture|kinematic'),
                ('respiration', r'respirat|breathing belt'), ('MEG', r'\bmeg\b'), ('TMS/tDCS', r'\btms\b|tdcs|transcranial')]
@@ -1394,7 +1394,7 @@ def cmd_measure(argv):
 
 def _http_json(url, timeout=30):
     import urllib.request
-    req = urllib.request.Request(url, headers={'User-Agent': 'fnirs-census/1.0 (mailto:noreply@example.org)'})
+    req = urllib.request.Request(url, headers={'User-Agent': 'fnirs-census/1.0 (contact:noreply@example.org)'})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode('utf-8'))
 

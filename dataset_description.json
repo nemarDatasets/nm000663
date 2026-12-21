@@ -15,7 +15,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "bids_nirs converter (converter-agent, scripts/bids_nirs)",
       "Version": "4efc8a880f",
       "CodeURL": "https://github.com/nemarDatasets/nm000663/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -38,5 +38,5 @@
     "Centre National de la Recherche Scientifique, CNRS 80PRIME‐ 2020‐KinAImotion",
     "Université de Lille, PhD ministerial grant 2018"
   ],
-  "Version": "1.0.23"
+  "Version": "1.0.24"
 }

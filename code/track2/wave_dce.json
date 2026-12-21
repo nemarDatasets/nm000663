@@ -5,7 +5,7 @@
   "D": {
    "base_commit": "d6ecad841718de3acf3b52f5c0825eb49c31368f",
    "code_manifest_sha256": "0ea1acebeb08380de4b0a42187fceec2746c5332df885b4934eab0c12791babd",
-   "code_version": "geomd0_v4",
+   "code_version": "geometry_v4",
    "files_sha256": {
     "derivatives/fnirs-montage/README.md": "78a8eeb3f9ca87c34e011596e12e9cd16a67a6ce1e47e8cb05e01f07630edfd8",
     "derivatives/fnirs-montage/dataset_description.json": "3d053bae1f5e0ac612a5d5dcdb38915faef5f50b0c1c12ae4d21c81530e7f829",
@@ -70,7 +70,7 @@
    "manifest_sha256": "b3df923396867b88df7db70a0c0bd53efe27789054b49fcf2c493cfb28f0a4b8",
    "path": "<PATH_TO_DATA>",
    "qa": {
-    "detail": "PASS entry tiers ['T4'] (entry code geomd0_v4, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
+    "detail": "PASS entry tiers ['T4'] (entry code geometry_v4, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
     "pass_json": "<PATH_TO_DATA>",
     "pass_json_sha256": "614274f0d291b37a2854d11c457bc78c4e0440252426c962a26fb22f7ab35873",
     "state": "pass"
@@ -86,10 +86,10 @@
   "D": {
    "base_commit": "d6ecad841718de3acf3b52f5c0825eb49c31368f",
    "bytes": 96970,
-   "code_version": "geomd0_v4",
+   "code_version": "geometry_v4",
    "n_files": 59,
    "qa": {
-    "detail": "PASS entry tiers ['T4'] (entry code geomd0_v4, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
+    "detail": "PASS entry tiers ['T4'] (entry code geometry_v4, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
     "pass_json": "<PATH_TO_DATA>",
     "pass_json_sha256": "614274f0d291b37a2854d11c457bc78c4e0440252426c962a26fb22f7ab35873",
     "state": "pass"
@@ -101,5 +101,5 @@
   }
  },
  "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
- "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+ "written_by": "bids_nirs.track2_dce build-dce (public NEMAR enrichment, Track 2 wave DCE)"
 }

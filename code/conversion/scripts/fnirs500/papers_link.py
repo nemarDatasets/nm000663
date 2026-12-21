@@ -34,7 +34,7 @@ import papers_extract as PX  # noqa: E402
 JOB = os.environ.get('JOB_NAME', 'local')
 OUTC = os.environ.get('CENSUS_OUT', CENSUS)
 os.makedirs(OUTC, exist_ok=True)
-MAILTO = 'b.aristimunha@gmail.com'
+MAILTO = '<EMAIL_REDACTED>'
 FNIRS_RE = re.compile(r'fnirs|f-nirs|near[- ]infrared|\bnirs\b|optical topograph|diffuse optical|hemodynamic|haemodynamic|hyperscanning', re.I)
 
 STRONG_REL = re.compile(r'issupplementto|isdescribedby|isreferencedby|iscitedby|is-supplement|issupplementedby|article_doi|osf preprint|'
@@ -472,7 +472,7 @@ def get_fulltext(paper):
                 if os.path.exists(pc):
                     data = open(pc, 'rb').read()
                 else:
-                    req = urllib.request.Request(u, headers={'User-Agent': 'eegdash-fnirs500/0.1 (mailto:%s)' % MAILTO})
+                    req = urllib.request.Request(u, headers={'User-Agent': 'eegdash-nirs_catalog/0.1 (contact:%s)' % MAILTO})
                     time.sleep(1.0)
                     data = urllib.request.urlopen(req, timeout=40).read(40_000_000)
                     if data[:4] == b'%PDF':
@@ -768,7 +768,7 @@ def write_md(rows, out, lrows, S, conf, ev, by):
     bc = S['top_by_conf']
     a('# fNIRS census: dataset -> paper links')
     a('')
-    a(f"Built {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())} by scripts/fnirs500/papers_link.py (branch fnirs-papers). Rows: {S['rows']}.")
+    a(f"Built {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())} by scripts/nirs_catalog/papers_link.py (branch fnirs-papers). Rows: {S['rows']}.")
     a('Files: `paper_links.csv` (every scored link: top + alternates, route, evidence, confidence, version), '
       '`fnirs_datasets_papers.csv` (census table + best link + *_paper values with provenance + conflicts), `papers_summary.json`.')
     a('')
