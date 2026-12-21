@@ -168,7 +168,7 @@ sub-326
 ```
 # Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements (fNIRS)
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF).
+dataset copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF).
 
 ## Original description (repository metadata, shortened)
 

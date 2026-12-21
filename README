@@ -34,7 +34,9 @@ sub-301/ ... sub-326/
 task-CD_events.json  task-WK_events.json
 sourcedata/README  sourcedata/LICENCE-source.txt
 code/README  code/conversion/  code/pipeline/  code/processing/
-code/paper_match/  code/qc/  code/review/  code/track2/  code/summary.json
+code/paper_match/  code/qc/  code/review/  code/track2/
+code/track2/enrichment_ab.json  code/track2/enrichment_dce.json
+code/summary.json
 derivatives/fnirs-montage/
 derivatives/neuralreport/
 ```

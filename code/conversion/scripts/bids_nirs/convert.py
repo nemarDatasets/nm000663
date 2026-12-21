@@ -4,7 +4,7 @@ Usage (inside a batch conversion job):
   python -m bids_nirs.convert --id <plan id> --out <bids dir> --work <work dir> [--config configs/<id>.json]
          [--commit <sha>] [--limit N]
 
-Inputs: R6/plan/plan.tsv row, census row (fnirs_datasets_papers.csv) and the census measure record listing every
+Inputs: WORK_ROOT/plan/plan.tsv row, census row (fnirs_datasets_papers.csv) and the census measure record listing every
 recording (virtual path, format, fingerprint). The download tree is read-only; archive members are staged in --work.
 Outputs: the BIDS tree; <work>/conversion_report.json (per-recording round-trip, events and channel checks);
 <work>/forbidden_tokens.txt (pseudonymised source codes for the privacy screen, mode 600, never deposited).
@@ -35,7 +35,7 @@ from .snirf_io import read_snirf, sanitized_copy, source_event_rows, write_snirf
 from .stage import Stager
 
 R5 = '<PATH_TO_DATA>'
-R6 = '<PATH_TO_DATA>'
+WORK_ROOT = '<PATH_TO_DATA>'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 FORMAT_PRIORITY = ['snirf', 'nirs', 'nirx']
@@ -53,7 +53,7 @@ def load_row(cid):
 
 
 def load_plan(pid):
-    for r in csv.DictReader(open(f'{R6}/plan/plan.tsv', encoding='utf-8'), delimiter='\t'):
+    for r in csv.DictReader(open(f'{WORK_ROOT}/plan/plan.tsv', encoding='utf-8'), delimiter='\t'):
         if r['id'] == pid:
             return r
     raise KeyError(pid)

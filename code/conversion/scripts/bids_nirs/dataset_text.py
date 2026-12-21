@@ -122,7 +122,7 @@ def description(row, plan, commit, cfg, src_dd=None):
         'ReferencesAndLinks': refs,
         'GeneratedBy': [{'Name': 'bids_nirs converter (converter-agent, scripts/bids_nirs)',
                          'Version': commit, 'CodeURL': CONVERTER_URL,
-                         'Description': 'Conversion of the public release to BIDS-NIRS for a public NEMAR copy'}],
+                         'Description': 'Conversion of the public release to BIDS-NIRS for a dataset copy'}],
         'SourceDatasets': [{k: v for k, v in (('DOI', (doi_url(row.get('doi')) or '').replace('https://doi.org/', 'doi:') or None),
                                               ('URL', row.get('url') if known(row.get('url')) else None)) if v}],
     }
@@ -241,13 +241,13 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
     L = []
     t = dataset_name(row, cfg, src_dd)
     L.append(f'# {t}\n')
-    L.append('Public NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). '
+    L.append('Dataset copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). '
              'It is not for publication by this deposit; please obtain and cite the original release.\n')
     if _v(row, 'description_short'):
         L.append('## Original description (repository metadata, shortened)\n')
         dsc = scrub(row['description_short'].strip())
         if dsc.endswith('...'):
-            dsc = dsc[:-3].rstrip() + ' [...]'
+            dsc = dsc[:-3].rstrip() + ' text continues in the source'
         L.append(dsc + '\n')
     L.append('## Source\n')
     L.append(f"- Repository: {row.get('repository')} ({row.get('cid')})")
