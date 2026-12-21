@@ -1,3 +1,6 @@
+1.0.25	2026-12-21
+	- Cleaned internal tool identifiers from fsaverage montage derivatives.
+
 1.0.24	2026-12-21
 	- Scrubbed remaining internal infrastructure, pipeline, path, and personal contact identifiers from the public code and report metadata.
 
@@ -11,4 +14,4 @@
 	- Updated LICENSE to byte-exact official NEMAR CC-BY-4.0 legal text, replaced cluster/workstation paths in code/ with <PATH_TO_DATA>, added Directory layout section to README, and clarified historical removed paths in README and CHANGES.
 
 1.0.18–1.0.0	2026-12-12 to 2026-11-08
-	- Historical releases: pinned the Zenodo source and ethics metadata; consolidated the release to 52 recordings for 26 participants; added/remediated provenance, QC, README, licensing, metadata enrichment, paper-match notes, montage derivatives, and processing code. Initial release was a private NEMAR copy.
+	- Historical releases: pinned the Zenodo source and ethics metadata; consolidated the release to 52 recordings for 26 participants; added/remediated provenance, QC, README, licensing, metadata enrichment, paper-match notes, montage derivatives, and processing code. Initial release was a private copy.
