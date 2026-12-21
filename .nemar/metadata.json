@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements",
-  "description": "This dataset provides frontal continuous-wave fNIRS recordings from 26 participants performing continuous finger circle-drawing and whole-body walking/stepping movements. It supports investigation of how motor pacing affects frontal haemodynamic responses. The release is a BIDS-NIRS conversion of the original Zenodo deposit and contains unfiltered SNIRF light-intensity data, optode montage derivatives, and an automated QC report.",
-  "methods_description": "Continuous-wave light-intensity fNIRS was recorded with a Shimadzu FOIRE-3000/16 system at 4.54545 Hz with 129 channels per recording. Each of the 26 participants completed one circle-drawing (task-CD) and one walking/stepping (task-WK) recording. Signals are unfiltered and not resampled.",
+  "description": "This dataset provides frontal continuous-wave fNIRS recordings from 26 participants performing continuous finger circle-drawing and walking/stepping tasks under different motor pacing conditions. It is a BIDS-NIRS conversion of the public Zenodo release and contains raw SNIRF recordings, events, optode and channel information, and montage derivatives. The data support investigation of frontal haemodynamic responses during upper-limb and whole-body movements.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu FOIRE-3000/16 system at about 4.55 Hz, with 129 channels per recording. Each participant completed one circle-drawing (CD) task and one walking/stepping (WK) task. Signals are unfiltered and not resampled in this release.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,9 +46,7 @@
       "term": "haemodynamic response"
     },
     {
-      "term": "Walking",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+      "term": "walking"
     },
     {
       "term": "circle drawing"
@@ -118,5 +116,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "af350433149e86a586d591af7859796ecdfd023acc39631101cbf95eb32df42b"
+  "source_hash": "a8a3a50f1d26f01f7762b90009380acec86844199449387ad28899ceca5d03e7"
 }
