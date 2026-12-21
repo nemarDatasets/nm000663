@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements",
-  "description": "Frontal continuous-wave fNIRS recordings from 26 participants performing continuous circle-drawing (finger) and walking/stepping (whole-body) movements, used to study how motor pacing affects frontal haemodynamic responses. The dataset is a BIDS-NIRS conversion of the Zenodo release and includes raw SNIRF recordings, events, optode montages, and an automated QC report.",
-  "methods_description": "Continuous-wave light-intensity fNIRS was recorded with a Shimadzu FOIRE-3000/16 system at 4.55 Hz, with 129 channels per recording. Each participant completed one circle-drawing task and one walking task. Signals are unfiltered and not resampled in this release.",
+  "description": "Continuous-wave functional near-infrared spectroscopy (fNIRS) recordings of frontal haemodynamic responses from 26 participants performing continuous circle-drawing (finger) and walking/stepping (whole-body) movements under different motor pacing conditions. The dataset examines how motor pacing affects prefrontal haemodynamic activity during continuous upper-limb and whole-body movement. It is a BIDS-NIRS conversion of the Zenodo release, with unfiltered SNIRF recordings and a derived fNIRS montage projection.",
+  "methods_description": "Frontal continuous-wave fNIRS was recorded with a Shimadzu FOIRE-3000/16 system at about 4.55 Hz, with 129 channels per recording. Each of 26 participants completed one circle-drawing task (task-CD) and one walking/stepping task (task-WK). Signals are unfiltered and not resampled.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,18 +37,21 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "motor pacing"
     },
     {
       "term": "prefrontal cortex"
     },
     {
-      "term": "hemodynamic response"
-    },
-    {
       "term": "Walking",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+    },
+    {
+      "term": "hemodynamics"
     },
     {
       "term": "circle drawing"
@@ -78,9 +81,6 @@
   ],
   "funding_references": [
     {
-      "funder_name": "Agence Nationale de la Recherche, 11-EQPX-0023"
-    },
-    {
       "funder_name": "Agence Nationale de la Recherche, ANR‐11‐EQPX‐0023"
     },
     {
@@ -91,11 +91,11 @@
     },
     {
       "funder_name": "Agence Nationale de la Recherche",
-      "award_number": "ANR-11-EQPX-0023"
+      "award_number": "11-EQPX-0023"
     },
     {
       "funder_name": "Centre National de la Recherche Scientifique",
-      "award_number": "CNRS 80PRIME-2020-KinAImotion"
+      "award_number": "80PRIME-2020-KinAImotion"
     },
     {
       "funder_name": "Université de Lille",
@@ -121,5 +121,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d760c22c313307b06f35f469a600f00bbd193bc91f584319ebaad1b9a9a6f7a2"
+  "source_hash": "626eb6080fbd2f422863cdc1654d9ed38fe43f0bb6f9cbca6ee9de4f3d818434"
 }
