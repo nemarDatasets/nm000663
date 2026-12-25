@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements",
-  "description": "Continuous-wave functional near-infrared spectroscopy (fNIRS) recordings of frontal haemodynamic responses from 26 participants performing continuous circle-drawing (finger) and walking/stepping (whole-body) movements under different motor pacing conditions. The dataset examines how motor pacing affects prefrontal haemodynamic activity during continuous upper-limb and whole-body movement. It is a BIDS-NIRS conversion of the Zenodo release, with unfiltered SNIRF recordings and a derived fNIRS montage projection.",
-  "methods_description": "Frontal continuous-wave fNIRS was recorded with a Shimadzu FOIRE-3000/16 system at about 4.55 Hz, with 129 channels per recording. Each of 26 participants completed one circle-drawing task (task-CD) and one walking/stepping task (task-WK). Signals are unfiltered and not resampled.",
+  "description": "Frontal continuous-wave fNIRS recordings from 26 participants performing continuous circle-drawing (finger) and walking/stepping (whole-body) movements, used to study how motor pacing affects frontal haemodynamic responses. The release provides raw SNIRF recordings (129 channels, 4.55 Hz) from a Shimadzu FOIRE-3000/16 system, converted to BIDS-NIRS, with a derived optode montage projection and an automated QC report.",
+  "methods_description": "Continuous-wave light-intensity fNIRS was recorded with a Shimadzu FOIRE-3000/16 system at about 4.55 Hz over 129 channels. Each of the 26 participants completed one circle-drawing task and one walking/stepping task. The signals are unfiltered and not resampled.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,13 +37,13 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "motor pacing"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "frontal cortex"
+    },
+    {
+      "term": "haemodynamic response"
     },
     {
       "term": "Walking",
@@ -51,10 +51,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     },
     {
-      "term": "hemodynamics"
-    },
-    {
-      "term": "circle drawing"
+      "term": "finger movement"
     }
   ],
   "related_identifiers": [
@@ -121,5 +118,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "626eb6080fbd2f422863cdc1654d9ed38fe43f0bb6f9cbca6ee9de4f3d818434"
+  "source_hash": "40e3e105b37a27d22d40906074ee3796eb2c632cb74c4592355ed8055e8fe318"
 }
