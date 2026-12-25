@@ -1,5 +1,7 @@
 # Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 NEMAR BIDS-NIRS release of frontal continuous-wave fNIRS recordings from the Zenodo Version 1 dataset (DOI: 10.5281/zenodo.5147920). The associated article is Guérin, Vincent, and Delevoye-Turrell (2023), *Psychophysiology*, DOI: 10.1111/psyp.14226.
 
 ## Dataset contents
