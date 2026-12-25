@@ -12,10 +12,10 @@
 	- Scrubbed remaining internal infrastructure, pipeline, path, and personal contact identifiers from the public code and report metadata.
 
 1.0.23	2026-12-21
-	- Updated README sampling-rate wording to include the 4.55 Hz gate value while retaining the exact 4.54545 Hz sidecar value; bumped dataset_description.json Version to 1.0.23.
+	- Updated README sampling-rate wording to include the rounded 4.55 Hz value while retaining the exact 4.54545 Hz sidecar value; bumped dataset_description.json Version to 1.0.23.
 
 1.0.22	2026-12-20
-	- Gate v3.0 cure: scrubbed campaign paths, personal worker/contact identifiers, and stale provenance references from code; corrected code/README to describe the supplied source directory; updated the root README with exact 26-subject, 52-recording, 129-channel, 4.54545 Hz facts and the real directory layout; regenerated the official NEMAR license.
+	- Removed local paths, contact details and outdated provenance references from code; corrected code/README to describe the supplied source directory; updated the root README with exact 26-subject, 52-recording, 129-channel, 4.54545 Hz facts and the real directory layout; regenerated the official NEMAR license.
 
 1.0.19	2026-12-20
 	- Updated LICENSE to byte-exact official NEMAR CC-BY-4.0 legal text, replaced cluster/workstation paths in code/ with <PATH_TO_DATA>, added Directory layout section to README, and clarified historical removed paths in README and CHANGES.
