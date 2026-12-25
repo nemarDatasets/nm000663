@@ -1,7 +1,5 @@
 # Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
-
 NEMAR BIDS-NIRS release of frontal continuous-wave fNIRS recordings from the Zenodo Version 1 dataset (DOI: 10.5281/zenodo.5147920). The associated article is Guérin, Vincent, and Delevoye-Turrell (2023), *Psychophysiology*, DOI: 10.1111/psyp.14226.
 
 ## Dataset contents
@@ -16,9 +14,19 @@ NEMAR BIDS-NIRS release of frontal continuous-wave fNIRS recordings from the Zen
 
 `participants.tsv` contains only `participant_id`; `participants.json` documents that field. No ages, exact dates, or crosswalk columns are distributed. The ethics approval recorded in `dataset_description.json` is from the University of Lille (France), reference 2017-8-S52. The source dataset is pinned to Zenodo Version 1.
 
-## Source and code
+## Source
 
-`sourcedata/` contains only the upstream provenance and licence notes: `sourcedata/README` and `sourcedata/LICENCE-source.txt`. The upstream archives and non-fNIRS source files are not present in this checkout. `code/` contains the conversion snapshot, processing pipeline, QC tools, paper-match notes, and review reports; its scripts accept source and output locations through command-line arguments or environment configuration. No archive or recording has been removed by this cure.
+- Dataset: Zenodo Version 1, DOI https://doi.org/10.5281/zenodo.5147920, URL https://zenodo.org/records/5147920, licence CC-BY-4.0.
+- Associated article: https://doi.org/10.1111/psyp.14226
+- The original source files (upstream archives, behavioural data and motion-capture data) are not part of this NEMAR copy; they remain available at the Zenodo record.
+
+## Ethics
+
+"The ethics committee of the University of Lille (France) approved the study (reference 2017-8-S52)." (Guérin et al., 2023, https://doi.org/10.1111/psyp.14226)
+
+## Code
+
+`code/` contains the conversion snapshot, processing pipeline, QC tools, paper-match notes, and review reports; its scripts accept source and output locations through command-line arguments or environment configuration.
 
 ## Derivatives
 
@@ -34,7 +42,6 @@ sub-301/ ... sub-326/
   nirs/*_nirs.snirf  *_nirs.json  *_channels.tsv  *_events.tsv
   nirs/*_optodes.tsv  *_coordsystem.json
 task-CD_events.json  task-WK_events.json
-sourcedata/README  sourcedata/LICENCE-source.txt
 code/README  code/conversion/  code/pipeline/  code/processing/
 code/paper_match/  code/qc/  code/review/  code/track2/
 code/track2/enrichment_ab.json  code/track2/enrichment_dce.json
