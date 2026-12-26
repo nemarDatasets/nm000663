@@ -4,9 +4,9 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Guérin, Ségolène M. R.",
-    "Vincent, Marion A.",
-    "Delevoye-Turrell, Yvonne N."
+    "Ségolène M. R. Guérin",
+    "Marion A. Vincent",
+    "Yvonne N. Delevoye-Turrell"
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.5147920",
@@ -15,7 +15,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "bids_nirs converter (converter-agent, scripts/bids_nirs)",
+      "Name": "bids_nirs",
       "Version": "4efc8a880f",
       "CodeURL": "https://github.com/nemarDatasets/nm000663/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -24,7 +24,7 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.5147920",
-      "URL": "https://doi.org/10.5281/zenodo.5147920",
+      "URL": "https://zenodo.org/records/5147920",
       "Version": "1"
     }
   ],
@@ -38,5 +38,5 @@
     "Centre National de la Recherche Scientifique, CNRS 80PRIME‐ 2020‐KinAImotion",
     "Université de Lille, PhD ministerial grant 2018"
   ],
-  "Version": "1.0.27"
+  "Version": "1.0.28"
 }
