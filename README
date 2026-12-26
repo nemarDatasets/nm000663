@@ -43,7 +43,7 @@ sub-301/ ... sub-326/
   nirs/*_optodes.tsv  *_coordsystem.json
 task-CD_events.json  task-WK_events.json
 code/README  code/conversion/  code/pipeline/  code/processing/
-code/paper_match/  code/qc/  code/review/  code/track2/
+internal paper-match directory (removed)  code/qc/  code/review/  code/track2/
 code/track2/enrichment_ab.json  code/track2/enrichment_dce.json
 code/summary.json
 derivatives/fnirs-montage/
