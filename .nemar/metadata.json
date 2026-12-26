@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements",
-  "description": "Continuous-wave fNIRS recordings of frontal haemodynamic activity from 26 participants performing continuous finger (circle-drawing) and whole-body (walking/stepping) movements under different motor pacing conditions. The dataset is a BIDS-NIRS conversion of the Zenodo release and supports investigation of how motor pacing affects prefrontal haemodynamic responses. Raw SNIRF files, channel tables, events, and optode montage derivatives are provided.",
-  "methods_description": "Frontal fNIRS was recorded with a Shimadzu FOIRE-3000/16 continuous-wave system at 4.55 Hz, yielding 129 channels per recording. Each of the 26 participants completed one circle-drawing task (task-CD) and one walking/stepping task (task-WK). The signals are unfiltered and not resampled.",
+  "description": "Raw BIDS-NIRS conversion of a frontal continuous-wave fNIRS dataset examining how motor pacing affects frontal haemodynamic responses during continuous finger (circle drawing) and whole-body (walking in place) movements. It contains 52 recordings from 26 participant labels, each with one circle drawing run and one walking run, acquired with a Shimadzu FOIRE-3000/16 system. Signals and time vectors are preserved without filtering or resampling, and event tables and montage derivatives are included.",
+  "methods_description": "Frontal and motor-region continuous-wave fNIRS was recorded with a Shimadzu FOIRE-3000/16 system (14 sources, 15 detectors, 129 light-intensity channels, about 4.55 Hz sampling). Participants performed clockwise circle drawing on a touchscreen and walking in place. Recordings were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,6 +30,30 @@
           "name": "SCALab, University of Lille"
         }
       ]
+    },
+    "Ségolène M. R. Guérin": {
+      "orcid": "0000-0003-0990-9408",
+      "affiliations": [
+        {
+          "name": "SCALab, University of Lille"
+        }
+      ]
+    },
+    "Marion A. Vincent": {
+      "orcid": "0000-0002-1761-7491",
+      "affiliations": [
+        {
+          "name": "SCALab, University of Lille"
+        }
+      ]
+    },
+    "Yvonne N. Delevoye-Turrell": {
+      "orcid": "0000-0003-4034-3684",
+      "affiliations": [
+        {
+          "name": "SCALab, University of Lille"
+        }
+      ]
     }
   },
   "keywords": [
@@ -43,13 +67,15 @@
       "term": "prefrontal cortex"
     },
     {
+      "term": "Walking",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+    },
+    {
+      "term": "circle drawing"
+    },
+    {
       "term": "hemodynamic response"
-    },
-    {
-      "term": "walking"
-    },
-    {
-      "term": "finger movement"
     }
   ],
   "related_identifiers": [
@@ -103,7 +129,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.22 GB (130 files)"
+    "1.44 GB (182 files)"
   ],
   "formats": [
     ".html",
@@ -116,5 +142,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "30bd8de4e43f13c5793b6528bc17330040c49dd7299cc0ad674709bee2534926"
+  "source_hash": "376672974c793f101664977a65a99d038b1d6e32960f4c86f6ce20688623790b"
 }
