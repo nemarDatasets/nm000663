@@ -1,28 +1,28 @@
 1.0.28	2026-12-26
-	- Rebuilt the SNIRF containers with fixed date and time placeholders and BIDS subject labels. Regenerated NeuralReport.
-	- Documented the Zenodo file selection, event handling and differences from the paper. Updated task descriptions, contributor names and code documentation.
+  - Rebuilt the SNIRF containers with fixed date and time placeholders and BIDS subject labels. Regenerated NeuralReport.
+  - Documented the Zenodo file selection, event handling and differences from the paper. Updated task descriptions, contributor names and code documentation.
 
 1.0.27	2026-12-25
-	- Updated README Source, Ethics, Code and Directory layout sections to match the current file tree. No recording, channel or event file changed.
+  - Updated README Source, Ethics, Code and Directory layout sections to match the current file tree. No recording, channel or event file changed.
 
 1.0.26	2026-12-21
-	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-	- Neutralized workspace labels, truncated snippets, and internal review terms across code and documentation.
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+  - Neutralized workspace labels, truncated snippets, and internal review terms across code and documentation.
 
 1.0.25	2026-12-21
-	- Cleaned internal tool identifiers from fsaverage montage derivatives.
+  - Cleaned internal tool identifiers from fsaverage montage derivatives.
 
 1.0.24	2026-12-21
-	- Scrubbed remaining internal infrastructure, pipeline, path, and personal contact identifiers from the public code and report metadata.
+  - Scrubbed remaining internal infrastructure, pipeline, path, and personal contact identifiers from the public code and report metadata.
 
 1.0.23	2026-12-21
-	- Updated README sampling-rate wording to include the rounded 4.55 Hz value while retaining the exact 4.54545 Hz sidecar value; bumped dataset_description.json Version to 1.0.23.
+  - Updated README sampling-rate wording to include the rounded 4.55 Hz value while retaining the exact 4.54545 Hz sidecar value; bumped dataset_description.json Version to 1.0.23.
 
 1.0.22	2026-12-20
-	- Removed local paths, contact details and outdated provenance references from code; corrected code/README to describe the supplied source directory; updated the root README with exact 26-subject, 52-recording, 129-channel, 4.54545 Hz facts and the real directory layout; regenerated the official NEMAR license.
+  - Removed local paths, contact details and outdated provenance references from code; corrected code/README to describe the supplied source directory; updated the root README with exact 26-subject, 52-recording, 129-channel, 4.54545 Hz facts and the real directory layout; regenerated the official NEMAR license.
 
 1.0.19	2026-12-20
-	- Updated LICENSE to byte-exact official NEMAR CC-BY-4.0 legal text, replaced cluster/workstation paths in code/ with <PATH_TO_DATA>, added Directory layout section to README, and clarified historical removed paths in README and CHANGES.
+  - Updated LICENSE to byte-exact official NEMAR CC-BY-4.0 legal text, replaced cluster/workstation paths in code/ with <PATH_TO_DATA>, added Directory layout section to README, and clarified historical removed paths in README and CHANGES.
 
 1.0.18–1.0.0	2026-12-12 to 2026-11-08
-	- Historical releases: pinned the Zenodo source and ethics metadata; consolidated the release to 52 recordings for 26 participants; added/remediated provenance, QC, README, licensing, metadata enrichment, paper-match notes, montage derivatives, and processing code. Initial release was a private copy.
+  - Historical releases: pinned the Zenodo source and ethics metadata; consolidated the release to 52 recordings for 26 participants; added/remediated provenance, QC, README, licensing, metadata enrichment, paper-match notes, montage derivatives, and processing code. The initial deposit had private visibility.
