@@ -1,3 +1,6 @@
+1.0.29 2026-12-26
+	- Rebuilt all 52 SNIRF files value-by-value in HDF5 write mode with MeasurementDate=1985-01-01, MeasurementTime=00:00:00, and SubjectID=sub-XX (0 residual raw-byte date/time strings).
+
 1.0.28	2026-12-26
   - Rebuilt the SNIRF containers with fixed date and time placeholders and BIDS subject labels. Regenerated NeuralReport.
   - Documented the Zenodo file selection, event handling and differences from the paper. Updated task descriptions, contributor names and code documentation.
