@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements",
-  "description": "Raw BIDS-NIRS conversion of a frontal continuous-wave fNIRS dataset examining how motor pacing affects frontal haemodynamic responses during continuous finger (circle drawing) and whole-body (walking in place) movements. It contains 52 recordings from 26 participant labels, each with one circle drawing run and one walking run, acquired with a Shimadzu FOIRE-3000/16 system. Signals and time vectors are preserved without filtering or resampling, and event tables and montage derivatives are included.",
-  "methods_description": "Frontal and motor-region continuous-wave fNIRS was recorded with a Shimadzu FOIRE-3000/16 system (14 sources, 15 detectors, 129 light-intensity channels, about 4.55 Hz sampling). Participants performed clockwise circle drawing on a touchscreen and walking in place. Recordings were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "Raw BIDS-NIRS conversion of a frontal continuous-wave fNIRS dataset examining how motor pacing affects frontal haemodynamic responses during continuous finger (circle drawing) and whole-body (walking in place) movements. It contains 52 recordings from 26 participant labels, each with one circle drawing run and one walking run, acquired with a Shimadzu FOIRE-3000/16 system. Event tables preserve numeric trigger codes from the source SNIRF files.",
+  "methods_description": "Frontal and motor-region fNIRS was recorded with a Shimadzu FOIRE-3000/16 continuous-wave system (14 sources, 15 detectors, 129 channels, about 4.55 Hz sampling). Participants performed clockwise circle drawing on a touchscreen and walking in place. Signals and time vectors were preserved without filtering or resampling during conversion to BIDS-NIRS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -64,7 +64,10 @@
       "term": "motor pacing"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "frontal cortex"
+    },
+    {
+      "term": "hemodynamic response"
     },
     {
       "term": "Walking",
@@ -73,9 +76,6 @@
     },
     {
       "term": "circle drawing"
-    },
-    {
-      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -142,5 +142,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "376672974c793f101664977a65a99d038b1d6e32960f4c86f6ce20688623790b"
+  "source_hash": "9701a5a98647206d4ccf9cb54cd7b029ac9a1c83c3fd6b890bb55c350b48417e"
 }
