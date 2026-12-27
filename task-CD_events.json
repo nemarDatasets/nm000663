@@ -11,7 +11,14 @@
   },
   "trial_type": {
     "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
-    "LongName": "Event category"
+    "LongName": "Event category",
+    "Levels": {
+      "3": "Numeric stimulus/trigger code 3 preserved from the source SNIRF stim group (234 occurrences across 26 task-CD runs; 9 per run). Specific experimental condition label is not encoded in the source SNIRF.",
+      "5": "Numeric stimulus/trigger code 5 preserved from the source SNIRF stim group (78 occurrences across 26 task-CD runs; 3 per run). Specific experimental condition label is not encoded in the source SNIRF.",
+      "7": "Numeric stimulus/trigger code 7 preserved from the source SNIRF stim group (78 occurrences across 26 task-CD runs; 3 per run). Specific experimental condition label is not encoded in the source SNIRF.",
+      "8": "Numeric stimulus/trigger code 8 preserved from the source SNIRF stim group (78 occurrences across 26 task-CD runs; 3 per run). Specific experimental condition label is not encoded in the source SNIRF.",
+      "9": "Numeric stimulus/trigger code 9 preserved from the source SNIRF stim group (26 occurrences across 26 task-CD runs; 1 per run). Specific experimental condition label is not encoded in the source SNIRF."
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file",
