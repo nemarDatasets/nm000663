@@ -69,8 +69,8 @@ source $H/runner_env.sh >/dev/null 2>&1
 runner_setup_home
 export PATH="<PATH_TO_DATA>:<PATH_TO_DATA>:$PATH"
 clean(){ grep -v -E "Update available|bun update|Run: bun|^─|───"; }
-# the pod mounts only .../research-group/bpinto: group quota 219,902,325,555,200 B (login-node xattr of research-group, 2026-10-22); bpinto rbytes = group rbytes
-quota_free(){ $PY -c "import os;g='<PATH_TO_DATA>';b=g+'/bpinto'
+# the pod mounts only .../research-group/USER: group quota 219,902,325,555,200 B (login-node xattr of research-group, 2026-10-22); USER rbytes = group rbytes
+quota_free(){ $PY -c "import os;g='<PATH_TO_DATA>';b=g+'/USER'
 try: q=int(os.getxattr(g,'shared_storage.quota.max_bytes')); u=int(os.getxattr(g,'shared_storage.dir.rbytes'))
 except Exception: q=219902325555200; u=int(os.getxattr(b,'shared_storage.dir.rbytes'))
 print(q-u)"; }
