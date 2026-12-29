@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements",
-  "description": "Raw BIDS-NIRS conversion of a frontal continuous-wave fNIRS dataset examining how motor pacing affects frontal haemodynamic responses during continuous finger (circle drawing) and whole-body (walking in place) movements. It contains 52 recordings from 26 participant labels, each with one circle drawing run and one walking run, acquired with a Shimadzu FOIRE-3000/16 system. Event tables preserve the numeric trigger codes from the source SNIRF files.",
-  "methods_description": "Frontal and motor-region fNIRS was recorded with a Shimadzu FOIRE-3000/16 continuous-wave system (14 sources, 15 detectors, 129 channels, about 4.55 Hz sampling). Participants performed clockwise circle drawing on a touchscreen and walking in place. Signals and time vectors were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "Raw BIDS-NIRS conversion of a frontal continuous-wave fNIRS dataset comprising 52 recordings from 26 participant labels. Each participant performed one circle drawing task on a touchscreen and one walking-in-place task, to study the effects of motor pacing on frontal haemodynamic responses during continuous finger and whole-body movements. Recordings were made with a Shimadzu FOIRE-3000/16 system (14 sources, 15 detectors, 129 channels) and include event tables with numeric trigger codes.",
+  "methods_description": "Frontal and motor region fNIRS was recorded with a Shimadzu FOIRE-3000/16 continuous-wave system (14 sources, 15 detectors, 129 channels, about 4.55 Hz sampling). Each participant completed one clockwise circle drawing run on a touchscreen and one walking-in-place run. The SNIRF time vectors and signal samples were preserved without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,10 +37,12 @@
       "term": "fNIRS"
     },
     {
-      "term": "motor pacing"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "motor pacing"
     },
     {
       "term": "Walking",
@@ -51,7 +53,10 @@
       "term": "circle drawing"
     },
     {
-      "term": "hemodynamic response"
+      "term": "frontal cortex"
+    },
+    {
+      "term": "haemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -118,5 +123,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9701a5a98647206d4ccf9cb54cd7b029ac9a1c83c3fd6b890bb55c350b48417e"
+  "source_hash": "9614acc65cecd5d8d9a9af4a1b714f374d7485c403f5717af93841300b4560f5"
 }
