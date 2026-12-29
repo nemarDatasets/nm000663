@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000663-blue)](https://doi.org/10.82901/nemar.nm000663)
+
 # Effects of Motor Pacing on Frontal-Haemodynamic Responses during Continuous Finger and Whole-Body Movements
 
 This raw BIDS-NIRS dataset contains 52 frontal continuous-wave fNIRS recordings from 26 participant labels in the Zenodo deposit. Each label has one circle drawing run and one walking run. The release covers the deposited recordings before the article’s analysis exclusions.
